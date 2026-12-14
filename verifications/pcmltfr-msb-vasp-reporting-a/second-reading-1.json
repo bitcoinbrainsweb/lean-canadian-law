@@ -3,6 +3,8 @@
   "id": "PCMLTFR-D-ACT",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -19,6 +21,8 @@
   "id": "PCMLTFR-D-CASH",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -35,6 +39,8 @@
   "id": "PCMLTFR-D-CENTRE",
   "provision": "2(1)",
   "source": "P-24.501 s. 2(1)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -51,6 +57,8 @@
   "id": "PCMLTFR-D-CLIENT",
   "provision": "2(1)",
   "source": "P-24.501 s. 2(1)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -67,6 +75,8 @@
   "id": "PCMLTFR-D-CPS",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -83,6 +93,8 @@
   "id": "PCMLTFR-D-EFT",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -111,6 +123,8 @@
   "id": "PCMLTFR-D-ENTITY",
   "provision": "2(1)",
   "source": "P-24.501 s. 2(1)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -127,6 +141,8 @@
   "id": "PCMLTFR-D-FINAL-RECEIPT",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -143,6 +159,8 @@
   "id": "PCMLTFR-D-FINANCIAL-ENTITY",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -163,14 +181,21 @@
     "field": "conditions",
     "problem": "The condition 'terminal illness policy loans secured by the policy value are excluded from paragraph (c)' drops the qualifier that the terminal illness must significantly reduce the insured person's life expectancy, and drops that the loan is made by the insurer to a policy holder. An illness that is terminal without significantly reducing life expectancy would not meet the source test but meets the condition as written.",
     "source": "loans that are made by the insurer to a policy holder if the insured person has a terminal illness that significantly reduces their life expectancy and the loan is secured by the value of an insurance policy"
+   },
+   {
+    "field": "conditions",
+    "problem": "The condition 'loans solely to fund the life insurance policy are excluded from paragraph (c)' drops the actor restriction: the source excludes only loans made by the insurer to the policy holder. Paragraph (c) covers loans offered not only by a life insurance company but also by an entity that is a life insurance broker or agent, so under the condition as written a policy-funding loan made by a broker or agent that is not the insurer would be excluded from paragraph (c), while the source keeps it inside because it is not made by the insurer.",
+    "source": "loans that are made by the insurer to the policy holder for the sole purpose of funding the life insurance policy"
    }
   ],
-  "note": "The quote is the chapeau plus paragraph (a) only; paragraphs (b) to (e) are carried in the conditions. Exclusions (ii) and (iii) are sustained: the insurer and policy holder actors they name are fixed by paragraph (c)'s context."
+  "note": "The quote is the chapeau plus paragraph (a) only; paragraphs (b) to (e) are carried in the conditions. Exclusion (iii) is sustained: an advance payment to which the policy holder is entitled runs against the insurer by the nature of the entitlement, so dropping 'that are made to them by the insurer' does not widen that exclusion. Exclusion (ii) is different and is corrected above: paragraph (c) also covers loans offered by a life insurance broker or agent, which are not loans made by the insurer, so the dropped actor restriction is load-bearing there."
  },
  {
   "id": "PCMLTFR-D-FMSB",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -187,6 +212,8 @@
   "id": "PCMLTFR-D-INITIATION",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -203,6 +230,8 @@
   "id": "PCMLTFR-D-IEFT",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -219,6 +248,14 @@
   "id": "PCMLTFR-D-LARGE-CASH-RECORD",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [
+   {
+    "label": "large cash threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -235,6 +272,14 @@
   "id": "PCMLTFR-D-LARGE-VC-RECORD",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [
+   {
+    "label": "large virtual currency threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -251,6 +296,8 @@
   "id": "PCMLTFR-D-MSB",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -267,6 +314,8 @@
   "id": "PCMLTFR-D-PERSON",
   "provision": "2(1)",
   "source": "P-24.501 s. 2(1)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -283,6 +332,8 @@
   "id": "PCMLTFR-D-PRESCRIBED",
   "provision": "2(1)",
   "source": "P-24.501 s. 2(1)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -299,6 +350,8 @@
   "id": "PCMLTFR-D-PUBLIC-BODY",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -316,22 +369,38 @@
   "id": "PCMLTFR-D-VIRTUAL-CURRENCY",
   "provision": "1(2)",
   "source": "SOR/2002-184 s. 1(2)",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
    "statement": "right",
-   "conditions": "right",
+   "conditions": "wrong",
    "overrides": "right",
    "quote": "right",
-   "defLinks": "right"
+   "defLinks": "wrong"
   },
-  "verdict": "sustained",
-  "corrections": []
+  "verdict": "corrections",
+  "corrections": [
+   {
+    "field": "conditions",
+    "problem": "The condition 'paragraph (b) covers a private key of a cryptographic system enabling access to a paragraph (a) digital representation' drops the source's statement of who is enabled: paragraph (b) requires that the cryptographic system enable a person or entity to have access to the paragraph (a) digital representation of value. As written the condition carries any enabling of access, without the source's person-or-entity limitation, and the same omission is why the defLinks field is wrong.",
+    "source": "a private key of a cryptographic system that enables a person or entity to have access to a digital representation of value referred to in paragraph (a)"
+   },
+   {
+    "field": "defLinks",
+    "problem": "defLinks is empty, but the definition uses 'person or entity' in paragraph (b), and person and entity are defined terms encoded in this block as PCMLTFR-D-PERSON and PCMLTFR-D-ENTITY. Every other definition rule in the block that uses 'person or entity' links them (for example PCMLTFR-D-CLIENT, PCMLTFR-D-CPS, PCMLTFR-D-FINAL-RECEIPT, PCMLTFR-D-MSB); this definition alone carries no link for them. The nested terms it uses that are not encoded, fiat currency and funds, are correctly left unlinked and named as gaps in the statement.",
+    "source": "a private key of a cryptographic system that enables a person or entity to have access to a digital representation of value referred to in paragraph (a)"
+   }
+  ],
+  "note": "Paragraph (a)'s conditions and the quote are faithful; the quote stops at the end of paragraph (a), so paragraph (b) lives only in the conditions, which is where the condition finding sits."
  },
  {
   "id": "PCMLTFR-29.1",
   "provision": "29.1",
   "source": "SOR/2002-184 s. 29.1",
+  "kind": "definition",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -349,6 +418,14 @@
   "id": "PCMLTFR-30-1A",
   "provision": "30(1)(a)",
   "source": "SOR/2002-184 s. 30(1)(a)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -365,6 +442,14 @@
   "id": "PCMLTFR-30-1B",
   "provision": "30(1)(b)",
   "source": "SOR/2002-184 s. 30(1)(b)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -381,6 +466,14 @@
   "id": "PCMLTFR-30-1C",
   "provision": "30(1)(c)",
   "source": "SOR/2002-184 s. 30(1)(c)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -397,6 +490,14 @@
   "id": "PCMLTFR-30-1D",
   "provision": "30(1)(d)",
   "source": "SOR/2002-184 s. 30(1)(d)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -414,6 +515,14 @@
   "id": "PCMLTFR-30-1E",
   "provision": "30(1)(e)",
   "source": "SOR/2002-184 s. 30(1)(e)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -431,6 +540,14 @@
   "id": "PCMLTFR-30-1F",
   "provision": "30(1)(f)",
   "source": "SOR/2002-184 s. 30(1)(f)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -447,6 +564,8 @@
   "id": "PCMLTFR-30-2",
   "provision": "30(2)",
   "source": "SOR/2002-184 s. 30(2)",
+  "kind": "exemption",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -463,6 +582,14 @@
   "id": "PCMLTFR-31",
   "provision": "31",
   "source": "SOR/2002-184 s. 31",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "large cash threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -480,6 +607,14 @@
   "id": "PCMLTFR-32",
   "provision": "32",
   "source": "SOR/2002-184 s. 32",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "large virtual currency threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -496,6 +631,8 @@
   "id": "PCMLTFR-32.1-A",
   "provision": "32.1(a)",
   "source": "SOR/2002-184 s. 32.1(a)",
+  "kind": "exemption",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -513,6 +650,8 @@
   "id": "PCMLTFR-32.1-B",
   "provision": "32.1(b)",
   "source": "SOR/2002-184 s. 32.1(b)",
+  "kind": "exemption",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -529,6 +668,8 @@
   "id": "PCMLTFR-32.1-C",
   "provision": "32.1(c)",
   "source": "SOR/2002-184 s. 32.1(c)",
+  "kind": "exemption",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -545,6 +686,14 @@
   "id": "PCMLTFR-33-1A",
   "provision": "33(1)(a)",
   "source": "SOR/2002-184 s. 33(1)(a)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -561,6 +710,14 @@
   "id": "PCMLTFR-33-1B",
   "provision": "33(1)(b)",
   "source": "SOR/2002-184 s. 33(1)(b)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -577,6 +734,14 @@
   "id": "PCMLTFR-33-1C",
   "provision": "33(1)(c)",
   "source": "SOR/2002-184 s. 33(1)(c)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -593,6 +758,14 @@
   "id": "PCMLTFR-33-1D",
   "provision": "33(1)(d)",
   "source": "SOR/2002-184 s. 33(1)(d)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -609,6 +782,14 @@
   "id": "PCMLTFR-33-1E",
   "provision": "33(1)(e)",
   "source": "SOR/2002-184 s. 33(1)(e)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -625,6 +806,14 @@
   "id": "PCMLTFR-33-1F",
   "provision": "33(1)(f)",
   "source": "SOR/2002-184 s. 33(1)(f)",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "single transaction threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -641,6 +830,8 @@
   "id": "PCMLTFR-33-2",
   "provision": "33(2)",
   "source": "SOR/2002-184 s. 33(2)",
+  "kind": "exemption",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -657,6 +848,14 @@
   "id": "PCMLTFR-34",
   "provision": "34",
   "source": "SOR/2002-184 s. 34",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "large cash threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -673,6 +872,14 @@
   "id": "PCMLTFR-35",
   "provision": "35",
   "source": "SOR/2002-184 s. 35",
+  "kind": "duty",
+  "amounts": [
+   {
+    "label": "large virtual currency threshold in dollars",
+    "value": 10000,
+    "denominator": 1
+   }
+  ],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -689,6 +896,8 @@
   "id": "PCMLTFR-35.1-A",
   "provision": "35.1(a)",
   "source": "SOR/2002-184 s. 35.1(a)",
+  "kind": "exemption",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -705,6 +914,8 @@
   "id": "PCMLTFR-35.1-B",
   "provision": "35.1(b)",
   "source": "SOR/2002-184 s. 35.1(b)",
+  "kind": "exemption",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
@@ -721,6 +932,8 @@
   "id": "PCMLTFR-35.1-C",
   "provision": "35.1(c)",
   "source": "SOR/2002-184 s. 35.1(c)",
+  "kind": "exemption",
+  "amounts": [],
   "fields": {
    "kind": "right",
    "actor": "right",
