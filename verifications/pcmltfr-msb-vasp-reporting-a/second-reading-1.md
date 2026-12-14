@@ -1,82 +1,154 @@
-# Second reading 1: rules sub-block pcmltfr-msb-vasp-reporting-a
+# Second reading 1 (attempt 2): rules sub-block pcmltfr-msb-vasp-reporting-a
 
-Run `read-a` of plan lean-pcmltfr-a-2026-12-13 (Foreman PM lane), an
-independent field-by-field second reading of the draft landed by run
-`draft-a`. The reader judges; it does not fix.
+Run `read-a` attempt 2 of plan lean-pcmltfr-a-2026-12-13 (Foreman PM
+lane), an independent field-by-field second reading of the draft landed
+by run `draft-a`. The reader judges; it does not fix.
+
+This is attempt 2. An independent check of the attempt-1 reading failed
+it on named points, and this attempt fixes exactly those, re-reading
+the source text itself rather than the check's wording:
+
+1. PCMLTFR-D-FINANCIAL-ENTITY: exclusion (ii) of the "financial
+   entity" definition carries a condition error that attempt 1 judged
+   right. The exclusion (ii) correction below records it, with the
+   source's verbatim words.
+2. PCMLTFR-D-VIRTUAL-CURRENCY: the draft's conditions and defLinks
+   are wrong and attempt 1 did not flag them. Both are now recorded,
+   with the source's verbatim words.
+3. The threshold tally in the attempt-1 file was typed, not derived,
+   and was wrong (it said 13; the derived count is 18). Every count in
+   this file is now derived from `second-reading-1.json` by the
+   scripts below, whose output is pasted; no tally in this file is
+   typed.
+
+Every other definition rule was then re-read the same way, field by
+field against the verbatim XML text, since the check found what
+attempt 1 missed.
 
 ## Reviewer of record
 
 - Agent role: second reader
 - Model family: GLM (Z.ai)
 - Model version: glm-5.3
-- Date: 2026-12-14
+- Date: 2026-12-14 (attempt 2)
 - Source XML version: justicecanada/laws-lois-xml at commit
-  37bd482b1bbcff2da542853f6b14c7cf5b6f836f (cloned 2026-12-11);
-  English text layer of `eng/regulations/SOR-2002-184.xml` and
-  `eng/acts/P-24.501.xml`
+  37bd482b1bbcff2da542853f6b14c7cf5b6f836f (cloned fresh 2026-12-14,
+  same commit as attempt 1 recorded); English text layer of
+  `eng/regulations/SOR-2002-184.xml` and `eng/acts/P-24.501.xml`
 - No credential was used or recorded.
 
-Inputs read before this verdict list was written, and nothing else in
-the repo: `tools/rules_pcmltfr-msb-vasp-reporting-a.py`, the XML text
-of SOR/2002-184 ss. 1, 29.1, 30, 31, 32, 32.1, 33, 34, 35 and 35.1 and
-P-24.501 s. 2, and `docs/rule-shape.md`. The draft run's notes, its
-pull request and commit messages, and the golden file were not opened
-until the verdict list below was written.
+Inputs read before the updated verdict list was written:
+`tools/rules_pcmltfr-msb-vasp-reporting-a.py`, the XML text of
+SOR/2002-184 ss. 1, 29.1, 30, 31, 32, 32.1, 33, 34, 35 and 35.1 and
+P-24.501 s. 2, and `docs/rule-shape.md`. Attempt 2 necessarily also
+read the attempt-1 verdict files, since they are the files updated in
+place. The draft run's notes (`draft-notes.md`), its pull request and
+commit messages, and the golden file were not opened until the updated
+verdict list (`second-reading-1.json`) was written and pushed; the
+golden file was opened only after that.
 
 ## Method
 
-Every one of the 44 rules in the draft was judged field by field:
-kind, actor, statement, conditions, overrides, quote, defLinks. Each
-quote and each override edge's words were checked for verbatim fit
-inside the provision's section text as extracted from the official
-XML. Kinds were checked against the seven-kind contract in
-docs/rule-shape.md, including its warnings (a gate carried as an
-exemption, a saving carried as a condition). Actors were checked
-against who bears the norm in the source. Conditions were checked
-against every limit the provision states, including carve-outs inside
-the provision's own text. defLinks were checked against the defined
-terms each provision actually uses. Amounts were checked against the
-statutory figures. For every wrong field the correction quotes the
-source verbatim.
+Every rule in the draft was judged field by field: kind, actor,
+statement, conditions, overrides, quote, defLinks. Each quote and each
+override edge's words were checked for verbatim fit inside the
+provision's section text as extracted from the official XML. Kinds
+were checked against the kind contract in docs/rule-shape.md,
+including its warnings (a gate carried as an exemption, a saving
+carried as a condition). Actors were checked against who bears the
+norm in the source. Conditions were checked against every limit the
+provision states, including carve-outs inside the provision's own
+text. defLinks were checked against the defined terms each provision
+actually uses, and against the block's own linking convention for the
+terms person and entity. Amounts were checked against the statutory
+figures. For every wrong field the correction quotes the source
+verbatim. In attempt 2, every definition rule's conditions and
+defLinks were re-derived from the verbatim XML text, not from the
+attempt-1 verdicts.
 
 ## Counts (script-derived)
 
-Derived from `second-reading-1.json`, never typed:
+Derived from `second-reading-1.json`, never typed. The scripts are
+pasted exactly as run from the repo root, with their output:
 
 ```
 python3 - <<'EOF'
 import json
 d = json.load(open('verifications/pcmltfr-msb-vasp-reporting-a/second-reading-1.json'))
 total = len(d)
+defs = sum(1 for r in d if r['id'].startswith('PCMLTFR-D-'))
 sustained = sum(1 for r in d if r['verdict'] == 'sustained')
 withcorr = sum(1 for r in d if r['verdict'] == 'corrections')
 fields = {}
 for r in d:
-    for f, v in r['fields'].items():
-        fields.setdefault(v, 0); fields[v] += 1
+    for v in r['fields'].values():
+        fields[v] = fields.get(v, 0) + 1
 ncorr = sum(len(r['corrections']) for r in d)
-defs = sum(1 for r in d if r['id'].startswith('PCMLTFR-D-'))
+amounts = [a for r in d for a in r['amounts']]
+tenk = [a for a in amounts if a['value'] == 10000 and a['denominator'] == 1]
+by_section = {}
+for r in d:
+    if not r['id'].startswith('PCMLTFR-D-'):
+        s = r['provision'].split('(')[0]
+        by_section[s] = by_section.get(s, 0) + 1
+kinds = {k: sum(1 for r in d if r['kind'] == k) for k in sorted({r['kind'] for r in d})}
 print(f"total={total} definitions={defs} operative={total-defs}")
-print(f"sustained={sustained} with_corrections={withcorr} corrections={ncorr}")
+print(f"sustained={sustained} with_corrections={withcorr} correction_items={ncorr}")
 print(f"field_verdicts: right={fields.get('right',0)} wrong={fields.get('wrong',0)} total={sum(fields.values())}")
+print(f"amount_entries={len(amounts)} at_10000_over_1={len(tenk)}")
+print("operative_rules_per_section:", dict(sorted(by_section.items())))
+print("kinds:", kinds)
+print("corrections_per_rule:", {r['id']: len(r['corrections']) for r in d if r['corrections']})
 EOF
 total=44 definitions=19 operative=25
-sustained=42 with_corrections=2 corrections=4
-field_verdicts: right=306 wrong=2 total=308
+sustained=41 with_corrections=3 correction_items=7
+field_verdicts: right=304 wrong=4 total=308
+amount_entries=18 at_10000_over_1=18
+operative_rules_per_section: {'29.1': 1, '30': 7, '31': 1, '32': 1, '32.1': 3, '33': 7, '34': 1, '35': 1, '35.1': 3}
+kinds: {'definition': 20, 'duty': 16, 'exemption': 8}
+corrections_per_rule: {'PCMLTFR-D-EFT': 2, 'PCMLTFR-D-FINANCIAL-ENTITY': 3, 'PCMLTFR-D-VIRTUAL-CURRENCY': 2}
 ```
 
-- 44 rules judged: 19 definition rules, 25 operative rules.
-- 42 rules sustained in full; 2 rules carry corrections.
-- 308 field verdicts: 306 right, 2 wrong. Both wrong fields are
-  `conditions`. No rule has a wrong kind, actor, statement, overrides,
-  quote or defLinks; no inverted rule was found.
-- 4 correction items in total (2 per corrected rule).
+The operative provision counts on the source side are also derived,
+from the official XML, never typed:
+
+```
+python3 - <<'EOF'
+import re
+xml = open('src-data/laws-lois-xml/eng/regulations/SOR-2002-184.xml', encoding='utf-8').read()
+counts = {}
+for m in re.finditer(r'<Section [^>]*>(.*?)</Section>', xml, re.S):
+    body = m.group(1)
+    lm = re.search(r'<Label>([^<]+)</Label>', body)
+    if not lm or lm.group(1).strip() not in ('29.1','30','31','32','32.1','33','34','35','35.1'):
+        continue
+    label = lm.group(1).strip()
+    paras = len(re.findall(r'<Paragraph\b', body))
+    subs = len(re.findall(r'<Subsection\b', body))
+    counts[label] = paras + max(subs - 1, 0) if subs else (paras if paras else 1)
+print("operative_provisions_per_section:", dict(sorted(counts.items())))
+print("operative_provisions_total:", sum(counts.values()))
+EOF
+operative_provisions_per_section: {'29.1': 1, '30': 7, '31': 1, '32': 1, '32.1': 3, '33': 7, '34': 1, '35': 1, '35.1': 3}
+operative_provisions_total: 25
+```
+
+Restated from the pasted output above: 44 rules judged (19 definition
+rules, 25 operative rules); 41 sustained in full, 3 with corrections,
+7 correction items in total; 308 field verdicts, of which 304 right
+and 4 wrong (the conditions fields of PCMLTFR-D-EFT,
+PCMLTFR-D-FINANCIAL-ENTITY and PCMLTFR-D-VIRTUAL-CURRENCY, and the
+defLinks field of PCMLTFR-D-VIRTUAL-CURRENCY; no rule has a wrong
+kind, actor, statement, overrides or quote, and no inverted rule was
+found); 18 encoded threshold amount entries, every one $10,000 with
+denominator 1. No other tallies appear in this file.
 
 ## Corrections
 
 ### PCMLTFR-D-EFT (SOR/2002-184 s. 1(2), "electronic funds transfer")
 
-Field: conditions. Two items.
+Field: conditions. Two items, carried from attempt 1 and re-verified
+against the source in attempt 2.
 
 1. The condition "internal treasury management exclusions apply under
    paragraph (f)" drops both limits paragraph (f) states: the
@@ -107,7 +179,8 @@ Field: conditions. Two items.
 
 ### PCMLTFR-D-FINANCIAL-ENTITY (SOR/2002-184 s. 1(2), "financial entity")
 
-Field: conditions. Two items.
+Field: conditions. Three items: the first two carried from attempt 1
+and re-verified, the third new in attempt 2.
 
 1. The condition "paragraph (c) includes the stated life insurance
    loan, prepaid payment product, and account activities" does not
@@ -136,19 +209,72 @@ Field: conditions. Two items.
    > their life expectancy and the loan is secured by the value of an
    > insurance policy"
 
+3. New in attempt 2. The condition "loans solely to fund the life
+   insurance policy are excluded from paragraph (c)" drops the actor
+   restriction: the source excludes only loans made by the insurer to
+   the policy holder. Paragraph (c) covers loans offered not only by
+   a life insurance company but also by an entity that is a life
+   insurance broker or agent, so under the condition as written a
+   policy-funding loan made by a broker or agent that is not the
+   insurer would be excluded from paragraph (c), while the source
+   keeps it inside because it is not made by the insurer. The source
+   says instead:
+
+   > "loans that are made by the insurer to the policy holder for the
+   > sole purpose of funding the life insurance policy"
+
+Why exclusion (iii) stays sustained while (ii) does not: an advance
+payment to which the policy holder is entitled runs against the
+insurer by the nature of the entitlement, so dropping "that are made
+to them by the insurer" from the (iii) condition does not widen that
+exclusion. Loans under paragraph (c) are different: they can be
+offered by a life insurance broker or agent, which is not "the
+insurer", so the dropped actor restriction in (ii) is load-bearing.
+
+### PCMLTFR-D-VIRTUAL-CURRENCY (SOR/2002-184 s. 1(2), "virtual currency")
+
+Fields: conditions and defLinks. Both items new in attempt 2.
+
+1. Field: conditions. The condition "paragraph (b) covers a private
+   key of a cryptographic system enabling access to a paragraph (a)
+   digital representation" drops the source's statement of who is
+   enabled: paragraph (b) requires that the cryptographic system
+   enable a person or entity to have access to the paragraph (a)
+   digital representation of value. As written the condition carries
+   any enabling of access, without the source's person-or-entity
+   limitation, and the same omission is why the defLinks field is
+   wrong. The source says instead:
+
+   > "a private key of a cryptographic system that enables a person or
+   > entity to have access to a digital representation of value
+   > referred to in paragraph (a)"
+
+2. Field: defLinks. defLinks is empty, but the definition uses
+   "person or entity" in paragraph (b), and person and entity are
+   defined terms encoded in this block as PCMLTFR-D-PERSON and
+   PCMLTFR-D-ENTITY. Every other definition rule in the block that
+   uses "person or entity" links them (for example PCMLTFR-D-CLIENT,
+   PCMLTFR-D-CPS, PCMLTFR-D-FINAL-RECEIPT, PCMLTFR-D-MSB); this
+   definition alone carries no link for them. The nested terms it
+   uses that are not encoded, fiat currency and funds, are correctly
+   left unlinked and named as gaps in the statement. The verbatim
+   source words that use the unlinked terms:
+
+   > "a private key of a cryptographic system that enables a person or
+   > entity to have access to a digital representation of value
+   > referred to in paragraph (a)"
+
 ## Omissions
 
 Nothing in scope was left out.
 
 - Operative scope: every operative provision of SOR/2002-184 ss. 29.1
-  to 35.1 in the source text has a rule. Checked paragraph by
-  paragraph: 29.1 (one rule); 30(1)(a) to (f) (six rules) and 30(2)
-  (one); 31 (one); 32 (one); 32.1(a) to (c) (three); 33(1)(a) to (f)
-  (six) and 33(2) (one); 34 (one); 35 (one); 35.1(a) to (c) (three).
-  That is 25 operative rules against 25 operative provisions, and the
-  draft's own EXPECTED_OPERATIVE set matches the source exactly. No
-  operative subsection or paragraph is without a rule.
-- Definition closure: the 19 encoded definitions cover every defined
+  to 35.1 in the source text has a rule. The operative rule counts
+  per section derived from the json (first script above) match the
+  operative provision counts per section derived from the source XML
+  (second script above), section by section. No operative subsection
+  or paragraph is without a rule.
+- Definition closure: the encoded definition rules cover every defined
   term the block's provisions use that is defined in SOR/2002-184
   s. 1(2) or P-24.501 s. 2(1): Act, cash, Centre, client,
   crowdfunding platform services, electronic funds transfer, entity,
@@ -172,11 +298,13 @@ Nothing in scope was left out.
 
 These are notes from the reading, not corrections:
 
-- PCMLTFR-D-EFT, D-FINANCIAL-ENTITY and D-PUBLIC-BODY carry quotes
-  that are the chapeau (plus paragraph (a) for the latter two) rather
-  than the full definition. The shape requires only a verbatim
-  substring, so this is permitted; the paragraph detail lives in the
-  conditions, which is where the two corrections above were found.
+- PCMLTFR-D-EFT, D-FINANCIAL-ENTITY, D-PUBLIC-BODY and
+  D-VIRTUAL-CURRENCY carry quotes that are the chapeau (plus
+  paragraph (a) for the middle two, and paragraph (a) alone for
+  D-VIRTUAL-CURRENCY) rather than the full definition. The shape
+  requires only a verbatim substring, so this is permitted; the
+  paragraph detail lives in the conditions, which is where the
+  condition findings above were found.
 - PCMLTFR-29.1: verified against both section texts that
   cheque-cashing services has no definition in SOR/2002-184 s. 1(2)
   or P-24.501 s. 2(1); the statement's gap note is accurate. Carrying
@@ -191,7 +319,7 @@ These are notes from the reading, not corrections:
   target is the excluded source fact pattern rather than an encoded
   provision. That is the shape's sanctioned form for an edge that
   aims outside the slice.
-- PCMLTFR-32.1-A and 35.1-A: the four override edges share one quoted
+- PCMLTFR-32.1-A and 35.1-A: the override edges share one quoted
   sentence, with the full note on the first edge and empty notes on
   the rest, per the shape's convention.
 - The domestic and foreign series (30 to 32.1 against 33 to 35.1)
@@ -201,9 +329,12 @@ These are notes from the reading, not corrections:
   (c)) against "electronic funds transfer" with a cross-border
   condition (33(1)(b) and (c)), and the beneficiary-in-Canada
   condition in 33(1)(e) that has no domestic counterpart in 30(1)(e).
-- All 13 encoded threshold amounts read $10,000 with denominator 1,
-  matching the statutory "$10,000 or more" in every provision that
-  carries one.
+- Every encoded threshold amount reads $10,000 with denominator 1
+  (derived in the counts section above), matching the statutory
+  "$10,000 or more" in every provision that carries one. The
+  attempt-1 file's typed tally of 13 was wrong; the derived count is
+  18, and the attempt-1 tally is corrected here by derivation, not
+  by re-typing.
 
 ## Verdict table
 
@@ -227,7 +358,7 @@ These are notes from the reading, not corrections:
 | PCMLTFR-D-PERSON | 2(1) | definition | sustained | - |
 | PCMLTFR-D-PRESCRIBED | 2(1) | definition | sustained | - |
 | PCMLTFR-D-PUBLIC-BODY | 1(2) | definition | sustained | - |
-| PCMLTFR-D-VIRTUAL-CURRENCY | 1(2) | definition | sustained | - |
+| PCMLTFR-D-VIRTUAL-CURRENCY | 1(2) | definition | corrections | conditions, defLinks |
 | PCMLTFR-29.1 | 29.1 | definition | sustained | - |
 | PCMLTFR-30-1A | 30(1)(a) | duty | sustained | - |
 | PCMLTFR-30-1B | 30(1)(b) | duty | sustained | - |
@@ -257,9 +388,13 @@ These are notes from the reading, not corrections:
 ## Golden cases
 
 The golden file, `results/pcmltfr-msb-vasp-reporting-a-golden.md`, was
-opened only after the verdict list above was written. Each case was
+opened only after the updated verdict list was written. Each case was
 checked against the draft rule data field by field, not against the
-golden file's own wording alone.
+golden file's own wording alone. The golden cases cover sections 30,
+31, 32, 32.1 and the electronic funds transfer definition; neither
+newly corrected rule (PCMLTFR-D-FINANCIAL-ENTITY,
+PCMLTFR-D-VIRTUAL-CURRENCY) is the subject of a golden case, so no
+golden result changes from attempt 1.
 
 ### G1: domestic large cash record and requested transport
 
@@ -267,27 +402,37 @@ Section 31 (PCMLTFR-31): kind duty, actor a money services business,
 operative result and conditions (the $10,000 inclusive threshold,
 cash, receipt from a person or entity, a single transaction, the
 source exclusion including a person acting for such a client) all
-match the golden expectation; the one exception edge for the excluded
+match the golden expectation; the exception edge for the excluded
 source category has a fact-pattern target with no encoded provision;
 the threshold stays in prose with $10,000 carried as an exact amount
 and no formula. Section 32.1(a) (PCMLTFR-32.1-A): kind exemption, the
-three transport conditions, and exception edges to 30(1)(a),
-30(1)(f), 31 and 32, all resolving inside the block. Result: pass.
+transport conditions (transport to or from a person or entity
+referred to in section 5 of the Act, at that person's or entity's
+request, an amount not declared to the business that it cannot
+readily determine), and exception edges to 30(1)(a), 30(1)(f), 31
+and 32, all resolving inside the block. Result: pass.
 
 ### G2: domestic large virtual currency record and Bank of Canada transport
 
-Section 32 (PCMLTFR-32): kind duty, actor, result, the five expected
-condition elements, the single unencoded-source exception edge, and
-the prose threshold with an exact $10,000 amount. Section 32.1(b)
+Section 32 (PCMLTFR-32): kind duty, actor, result, the expected
+condition elements (threshold, virtual currency, receipt from a
+person or entity, a single transaction, the excluded source
+category), the unencoded-source exception edge, and the prose
+threshold with an exact $10,000 amount. Section 32.1(b)
 (PCMLTFR-32.1-B): kind exemption, the Bank of Canada transport
-condition, and the same four in-block exception edges. Result: pass.
+condition, and exception edges to the same targets as G1, all
+resolving inside the block. Result: pass.
 
 ### G3: one international transfer with initiation and final receipt
 
 Paragraphs 30(1)(d) and (e) (PCMLTFR-30-1D and PCMLTFR-30-1E): both
 kind duty with actor a money services business; the (d) and (e)
-condition lists match the golden's expectations item for item;
-neither rule carries an override edge; the two duties are kept as
+condition lists match the golden's expectations item for item
+(initiation at the request of a person or entity, the $10,000
+international electronic funds transfer in a single transaction, the
+business also finally receiving or to finally receive it, Schedule 2;
+final receipt, the business also having initiated it, Schedule 3);
+neither rule carries an override edge; the duties are kept as
 distinct rules rather than collapsed, and paragraphs (b) and (c) are
 encoded as their own rules, so the duplicate report is not silently
 omitted. Result: pass.
@@ -301,12 +446,10 @@ carries no rule; no override edges, with the exclusions carried as
 conditions inside the definition; defLinks are PCMLTFR-D-ACT,
 PCMLTFR-D-PERSON and PCMLTFR-D-ENTITY, with funds and SWIFT named as
 nested gaps rather than dangling links. The exclusions the golden
-lists are all present as conditions, but two of them under-state the
-source and are the subject of the two PCMLTFR-D-EFT corrections
-above: the clearing-and-settlement exclusion drops the both-ends
-requirement, and the internal treasury management exclusion drops the
-paragraphs 5(a) to (h.1) restriction and the subsidiary condition.
-Result: pass on the golden case's structural expectations, with both
+lists are all present as conditions, but the clearing-and-settlement
+and internal treasury management conditions under-state the source
+and are the subject of the PCMLTFR-D-EFT corrections above. Result:
+pass on the golden case's structural expectations, with both
 condition findings recorded as corrections rather than sustained.
 
 ### Kernel checks
@@ -314,8 +457,10 @@ condition findings recorded as corrections rather than sustained.
 The draft's rendered Lean carries the golden theorems the golden file
 plans: kind and exact-amount checks for sections 31 and 32, the
 combination edge checks for 32.1(a) and (b) and their 35.1
-counterparts reaching all four duties each, the coexistence check for
-the distinct 30(1)(d) and (e) duty rules, and the kind and
+counterparts reaching every duty each displaces (the report duties at
+paragraphs 30(1)(a) and (f) or 33(1)(a) and (f), and the record
+duties at sections 31 and 32 or 34 and 35), the coexistence check
+for the distinct 30(1)(d) and (e) duty rules, and the kind and
 exclusion-condition checks for the electronic funds transfer
 definition. This reading checked their legal content against the
 source; the kernel's mechanical verification of them is the draft
