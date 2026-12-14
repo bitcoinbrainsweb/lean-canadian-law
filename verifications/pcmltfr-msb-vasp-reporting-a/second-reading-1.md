@@ -1,47 +1,47 @@
-# Second reading 1 (attempt 2): rules sub-block pcmltfr-msb-vasp-reporting-a
+# Second reading 1 (attempt 3): rules sub-block pcmltfr-msb-vasp-reporting-a
 
-Run `read-a` attempt 2 of plan lean-pcmltfr-a-2026-12-13 (Foreman PM
+Run `read-a` attempt 3 of plan lean-pcmltfr-a-2026-12-13 (Foreman PM
 lane), an independent field-by-field second reading of the draft landed
 by run `draft-a`. The reader judges; it does not fix.
 
-This is attempt 2. An independent check of the attempt-1 reading failed
-it on named points, and this attempt fixes exactly those, re-reading
-the source text itself rather than the check's wording:
+This is attempt 3. An independent check of the attempt-2 reading
+returned FAIL on one remaining point, and this attempt fixes exactly
+that one, re-reading the source text itself rather than the check's
+wording:
 
-1. PCMLTFR-D-FINANCIAL-ENTITY: exclusion (ii) of the "financial
-   entity" definition carries a condition error that attempt 1 judged
-   right. The exclusion (ii) correction below records it, with the
-   source's verbatim words.
-2. PCMLTFR-D-VIRTUAL-CURRENCY: the draft's conditions and defLinks
-   are wrong and attempt 1 did not flag them. Both are now recorded,
-   with the source's verbatim words.
-3. The threshold tally in the attempt-1 file was typed, not derived,
-   and was wrong (it said 13; the derived count is 18). Every count in
-   this file is now derived from `second-reading-1.json` by the
-   scripts below, whose output is pasted; no tally in this file is
-   typed.
+1. PCMLTFR-D-FINANCIAL-ENTITY: the check sustained attempt 2's reading
+   of the draft's conditions but found the corrections list incomplete:
+   the draft's exclusion (iii) condition omits the insurer-payment
+   qualifier. Attempt 3 re-read SOR/2002-184 s. 1(2) "financial
+   entity", every exclusion word by word against the draft's
+   conditions, and records each missing or wrong qualifier with the
+   source's verbatim words. The re-read confirms the omission in
+   exclusion (iii) on its own ground, withdraws attempt 2's contrary
+   note, and re-verifies the exclusion (i) and (ii) corrections.
 
-Every other definition rule was then re-read the same way, field by
-field against the verbatim XML text, since the check found what
-attempt 1 missed.
+Every other verdict from attempt 2 is kept: the re-read of the
+"financial entity" definition's inclusions (paragraphs (a), (b), (d)
+and (e)) sustains them as faithful condensations, and no other rule
+was re-opened, since the check raised no point against any other
+verdict.
 
 ## Reviewer of record
 
 - Agent role: second reader
 - Model family: GLM (Z.ai)
 - Model version: glm-5.3
-- Date: 2026-12-14 (attempt 2)
+- Date: 2026-12-14 (attempt 3)
 - Source XML version: justicecanada/laws-lois-xml at commit
   37bd482b1bbcff2da542853f6b14c7cf5b6f836f (cloned fresh 2026-12-14,
-  same commit as attempt 1 recorded); English text layer of
+  same commit as attempts 1 and 2 recorded); English text layer of
   `eng/regulations/SOR-2002-184.xml` and `eng/acts/P-24.501.xml`
 - No credential was used or recorded.
 
 Inputs read before the updated verdict list was written:
 `tools/rules_pcmltfr-msb-vasp-reporting-a.py`, the XML text of
 SOR/2002-184 ss. 1, 29.1, 30, 31, 32, 32.1, 33, 34, 35 and 35.1 and
-P-24.501 s. 2, and `docs/rule-shape.md`. Attempt 2 necessarily also
-read the attempt-1 verdict files, since they are the files updated in
+P-24.501 s. 2, and `docs/rule-shape.md`. Attempt 3 necessarily also
+read the attempt-2 verdict files, since they are the files updated in
 place. The draft run's notes (`draft-notes.md`), its pull request and
 commit messages, and the golden file were not opened until the updated
 verdict list (`second-reading-1.json`) was written and pushed; the
@@ -62,9 +62,10 @@ text. defLinks were checked against the defined terms each provision
 actually uses, and against the block's own linking convention for the
 terms person and entity. Amounts were checked against the statutory
 figures. For every wrong field the correction quotes the source
-verbatim. In attempt 2, every definition rule's conditions and
-defLinks were re-derived from the verbatim XML text, not from the
-attempt-1 verdicts.
+verbatim. Attempt 2 had re-derived every definition rule's conditions
+and defLinks from the verbatim XML text; attempt 3 re-read the
+"financial entity" definition's every exclusion word by word, and kept
+every other attempt-2 verdict.
 
 ## Counts (script-derived)
 
@@ -101,12 +102,12 @@ print("kinds:", kinds)
 print("corrections_per_rule:", {r['id']: len(r['corrections']) for r in d if r['corrections']})
 EOF
 total=44 definitions=19 operative=25
-sustained=41 with_corrections=3 correction_items=7
+sustained=41 with_corrections=3 correction_items=8
 field_verdicts: right=304 wrong=4 total=308
 amount_entries=18 at_10000_over_1=18
 operative_rules_per_section: {'29.1': 1, '30': 7, '31': 1, '32': 1, '32.1': 3, '33': 7, '34': 1, '35': 1, '35.1': 3}
 kinds: {'definition': 20, 'duty': 16, 'exemption': 8}
-corrections_per_rule: {'PCMLTFR-D-EFT': 2, 'PCMLTFR-D-FINANCIAL-ENTITY': 3, 'PCMLTFR-D-VIRTUAL-CURRENCY': 2}
+corrections_per_rule: {'PCMLTFR-D-EFT': 2, 'PCMLTFR-D-FINANCIAL-ENTITY': 4, 'PCMLTFR-D-VIRTUAL-CURRENCY': 2}
 ```
 
 The operative provision counts on the source side are also derived,
@@ -135,7 +136,7 @@ operative_provisions_total: 25
 
 Restated from the pasted output above: 44 rules judged (19 definition
 rules, 25 operative rules); 41 sustained in full, 3 with corrections,
-7 correction items in total; 308 field verdicts, of which 304 right
+8 correction items in total; 308 field verdicts, of which 304 right
 and 4 wrong (the conditions fields of PCMLTFR-D-EFT,
 PCMLTFR-D-FINANCIAL-ENTITY and PCMLTFR-D-VIRTUAL-CURRENCY, and the
 defLinks field of PCMLTFR-D-VIRTUAL-CURRENCY; no rule has a wrong
@@ -147,8 +148,8 @@ denominator 1. No other tallies appear in this file.
 
 ### PCMLTFR-D-EFT (SOR/2002-184 s. 1(2), "electronic funds transfer")
 
-Field: conditions. Two items, carried from attempt 1 and re-verified
-against the source in attempt 2.
+Field: conditions. Two items, carried from attempt 1, re-verified in
+attempt 2, untouched in attempt 3.
 
 1. The condition "internal treasury management exclusions apply under
    paragraph (f)" drops both limits paragraph (f) states: the
@@ -179,8 +180,9 @@ against the source in attempt 2.
 
 ### PCMLTFR-D-FINANCIAL-ENTITY (SOR/2002-184 s. 1(2), "financial entity")
 
-Field: conditions. Three items: the first two carried from attempt 1
-and re-verified, the third new in attempt 2.
+Field: conditions. Four items: the first two carried from attempt 1
+and re-verified, the third new in attempt 2, the fourth new in
+attempt 3.
 
 1. The condition "paragraph (c) includes the stated life insurance
    loan, prepaid payment product, and account activities" does not
@@ -223,17 +225,40 @@ and re-verified, the third new in attempt 2.
    > "loans that are made by the insurer to the policy holder for the
    > sole purpose of funding the life insurance policy"
 
-Why exclusion (iii) stays sustained while (ii) does not: an advance
+4. New in attempt 3. The condition "advance payments to which the
+   policy holder is entitled are excluded from paragraph (c)" drops
+   the qualifier that the advance payments must be made to the policy
+   holder by the insurer. Paragraph (c) covers accounts maintained
+   not only by a life insurance company, the insurer, but also by an
+   entity that is a life insurance broker or agent, so under the
+   condition as written an advance payment to which the policy holder
+   is entitled but made by someone other than the insurer would be
+   excluded from paragraph (c), while the source keeps it inside
+   because it is not made by the insurer. The source says instead:
+
+   > "advance payments to which the policy holder is entitled that
+   > are made to them by the insurer"
+
+Attempt 2 sustained exclusion (iii) on the view that an advance
 payment to which the policy holder is entitled runs against the
-insurer by the nature of the entitlement, so dropping "that are made
-to them by the insurer" from the (iii) condition does not widen that
-exclusion. Loans under paragraph (c) are different: they can be
-offered by a life insurance broker or agent, which is not "the
-insurer", so the dropped actor restriction in (ii) is load-bearing.
+insurer by the nature of the entitlement, so that dropping "that are
+made to them by the insurer" would not widen the exclusion. That view
+is withdrawn. It fails for the same reason attempt 2 itself corrected
+exclusion (ii): the "insurer" named in the exclusions is the life
+insurance company, while paragraph (c) also covers entities that are
+life insurance brokers or agents, which are not the insurer; an
+advance payment made by such a broker or agent to a policy holder
+entitled to it stays inside paragraph (c) under the source but falls
+outside it under the condition as written. The attempt-3 re-read also
+confirmed that the exclusion (i) and (ii) corrections above already
+record every qualifier those exclusions state, and that the
+inclusions in paragraphs (a), (b), (d) and (e) are faithful
+condensations of the source.
 
 ### PCMLTFR-D-VIRTUAL-CURRENCY (SOR/2002-184 s. 1(2), "virtual currency")
 
-Fields: conditions and defLinks. Both items new in attempt 2.
+Fields: conditions and defLinks. Both items new in attempt 2,
+untouched in attempt 3.
 
 1. Field: conditions. The condition "paragraph (b) covers a private
    key of a cryptographic system enabling access to a paragraph (a)
@@ -331,10 +356,7 @@ These are notes from the reading, not corrections:
   condition in 33(1)(e) that has no domestic counterpart in 30(1)(e).
 - Every encoded threshold amount reads $10,000 with denominator 1
   (derived in the counts section above), matching the statutory
-  "$10,000 or more" in every provision that carries one. The
-  attempt-1 file's typed tally of 13 was wrong; the derived count is
-  18, and the attempt-1 tally is corrected here by derivation, not
-  by re-typing.
+  "$10,000 or more" in every provision that carries one.
 
 ## Verdict table
 
@@ -391,10 +413,13 @@ The golden file, `results/pcmltfr-msb-vasp-reporting-a-golden.md`, was
 opened only after the updated verdict list was written. Each case was
 checked against the draft rule data field by field, not against the
 golden file's own wording alone. The golden cases cover sections 30,
-31, 32, 32.1 and the electronic funds transfer definition; neither
-newly corrected rule (PCMLTFR-D-FINANCIAL-ENTITY,
-PCMLTFR-D-VIRTUAL-CURRENCY) is the subject of a golden case, so no
-golden result changes from attempt 1.
+31, 32, 32.1 and the electronic funds transfer definition. Of the
+three corrected rules, only PCMLTFR-D-EFT is the subject of a golden
+case; PCMLTFR-D-FINANCIAL-ENTITY and PCMLTFR-D-VIRTUAL-CURRENCY are
+not, and the attempt-3 change touches only PCMLTFR-D-FINANCIAL-ENTITY,
+so no golden result changes from attempt 2. Attempt 3 re-checked each
+case below against the golden file after the updated verdict list was
+pushed.
 
 ### G1: domestic large cash record and requested transport
 
