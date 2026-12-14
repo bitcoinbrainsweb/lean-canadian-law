@@ -1,0 +1,4 @@
+SOR/2002-184 pcmltfr-msb-vasp-reporting-a: 44 rules, 19 defined terms, 30 override edges (26 resolved inside the block, 4 marked unencoded), 30 combination theorems
+
+1 CHECK FAILURES:
+ - PCMLTFR-D-ACT: quote is not a verbatim operative substring

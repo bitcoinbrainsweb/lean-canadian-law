@@ -6,7 +6,7 @@ Run date: 2026-12-14
 
 ## Status
 
-Work in progress. Setup passed and golden expectations are written. No rule data or rendered slice has been drafted.
+Draft complete. Setup, generation, source checks, Lean kernel checks, count checks, and mutation-based test proof passed. The independent second reading remains reserved for a separate run.
 
 ## Completed
 
@@ -18,6 +18,11 @@ Work in progress. Setup passed and golden expectations are written. No rule data
 - Read every in-scope operative provision and the relevant regulation and Act definitions.
 - Counted 25 expected operative rules and 19 directly used defined terms, for 44 expected rules.
 - Wrote four golden cases in `results/pcmltfr-msb-vasp-reporting-a-golden.md` before rule data.
+- Drafted 44 rules: 25 operative rules and 19 defined-term rules.
+- Generated 30 override edges, of which 26 resolve inside the block and four are explicitly unencoded source-category exclusions.
+- Generated 30 combination theorems, seven golden theorems, and the six required closing theorems.
+- Verified every closing, combination, and golden theorem with a failing mutation fixture, then restored the rule data and confirmed a clean pass.
+- Wrote `verifications/pcmltfr-msb-vasp-reporting-a/draft-notes.md` with counts, named gaps, and per-rule judgment calls.
 
 ## Direct definition closure, 19 terms
 
@@ -35,9 +40,10 @@ Act section 5(a) to (f), section 5(h) and (h.1), section 41, section 76, Schedul
 
 The existing `Cond` type only covers taxpayer predicates and cannot express a reporting transaction threshold. Prose conditions remain marked debt. The $10,000 quantities will be exact `amounts`; no formulas will be invented.
 
-## Next
+## Delivery
 
-1. Commit the golden expectations before adding any rule data.
-2. Draft the checker, renderer, rule data, and verification notes.
-3. Run the required checks, test proof, preflight, and open a pull request.
-4. Leave the independent second reading to a separate run.
+1. Golden expectations were committed before rule data, as required.
+2. Run the final check command and scope check at the completed draft.
+3. Commit and push only the allowlisted files, then run preflight at the pushed head.
+4. Open the pull request and post the RESULT envelope.
+5. Leave the independent second reading to a separate run.
