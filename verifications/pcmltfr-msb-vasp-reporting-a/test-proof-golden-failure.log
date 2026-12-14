@@ -1,0 +1,21 @@
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:715:68: error: Tactic `decide` proved that the proposition
+  rule_PCMLTFR_31.kind = RuleKind.duty
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:716:132: error: Tactic `decide` proved that the proposition
+  rule_PCMLTFR_31.amounts.contains ("large cash threshold in dollars", { num := 10000, den := 1 }) = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:717:71: error: Tactic `decide` proved that the proposition
+  rule_PCMLTFR_32.kind = RuleKind.duty
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:718:147: error: Tactic `decide` proved that the proposition
+  rule_PCMLTFR_32.amounts.contains ("large virtual currency threshold in dollars", { num := 10000, den := 1 }) = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:719:133: error: Tactic `decide` proved that the proposition
+  (rule_PCMLTFR_30_1D.kind == RuleKind.duty && decide ((rule_PCMLTFR_30_1E.kind == RuleKind.duty) = true)) = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:720:70: error: Tactic `decide` proved that the proposition
+  rule_PCMLTFR_D_EFT.kind = RuleKind.definition
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:721:160: error: Tactic `decide` proved that the proposition
+  rule_PCMLTFR_D_EFT.conditions.contains "internal treasury management exclusions apply under paragraph (f)" = true
+is false

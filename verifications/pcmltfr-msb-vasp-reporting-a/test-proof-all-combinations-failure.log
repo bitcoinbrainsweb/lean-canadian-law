@@ -1,0 +1,102 @@
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:684:87: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-A" "30(1)(a)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:685:87: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-A" "30(1)(f)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:686:81: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-A" "31" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:687:81: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-A" "32" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:688:87: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-B" "30(1)(a)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:689:87: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-B" "30(1)(f)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:690:81: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-B" "31" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:691:81: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-B" "32" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:692:87: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-C" "30(1)(a)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:693:88: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-C" "30(1)(f)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:694:82: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-C" "31" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:695:82: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32.1-C" "32" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:696:88: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-A" "33(1)(a)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:697:88: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-A" "33(1)(f)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:698:82: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-A" "34" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:699:82: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-A" "35" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:700:88: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-B" "33(1)(a)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:701:88: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-B" "33(1)(f)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:702:82: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-B" "34" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:703:82: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-B" "35" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:704:88: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-C" "33(1)(a)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:705:88: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-C" "33(1)(f)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:706:82: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-C" "34" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:707:82: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35.1-C" "35" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:708:86: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-30-2" "30(1)(a)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:709:86: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-33-2" "33(1)(a)" OverrideKind.exception = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:710:164: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-31"
+      "receipt from a financial entity or public body or from a person acting for such a client"
+      OverrideKind.exception =
+    true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:711:164: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-32"
+      "receipt from a financial entity or public body or from a person acting for such a client"
+      OverrideKind.exception =
+    true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:712:164: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-34"
+      "receipt from a financial entity or public body or from a person acting for such a client"
+      OverrideKind.exception =
+    true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:713:164: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-35"
+      "receipt from a financial entity or public body or from a person acting for such a client"
+      OverrideKind.exception =
+    true
+is false

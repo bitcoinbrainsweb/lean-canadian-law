@@ -1,0 +1,30 @@
+CASE ids_unique
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:677:50: error: Tactic `decide` proved that the proposition
+  idsUnique rules = true
+is false
+CASE sections_exist
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:678:72: error: Tactic `decide` proved that the proposition
+  sectionsExist sectionLabels rules = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:679:79: error: Tactic `decide` proved that the proposition
+  provisionsMatchSections rules = true
+is false
+CASE provisions_match_sections
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:679:79: error: Tactic `decide` proved that the proposition
+  provisionsMatchSections rules = true
+is false
+CASE quotes_present
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:680:58: error: Tactic `decide` proved that the proposition
+  quotesPresent rules = true
+is false
+CASE overrides_resolve
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:681:64: error: Tactic `decide` proved that the proposition
+  overridesResolve rules = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:708:86: error: Tactic `decide` proved that the proposition
+  edgeExists rules "PCMLTFR-30-2" "30(1)(a)" OverrideKind.exception = true
+is false
+CASE def_links_resolve
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:682:77: error: Tactic `decide` proved that the proposition
+  defLinksResolve definitionIds rules = true
+is false

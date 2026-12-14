@@ -1,0 +1,20 @@
+CASE ids_unique
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:677:50: error: Tactic `decide` proved that the proposition
+  idsUnique rules = true
+is false
+CASE sections_exist
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:678:72: error: Tactic `decide` proved that the proposition
+  sectionsExist sectionLabels rules = true
+is false
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:679:79: error: Tactic `decide` proved that the proposition
+  provisionsMatchSections rules = true
+is false
+CASE provisions_match_sections
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:679:79: error: Tactic `decide` proved that the proposition
+  provisionsMatchSections rules = true
+is false
+CASE quotes_present
+CaLaw/Rules/PcmltfrMsbVaspReportingA.lean:680:58: error: Tactic `decide` proved that the proposition
+  quotesPresent rules = true
+is false
+CASE overrides_resolve
