@@ -1,0 +1,495 @@
+You are the last independent checker before a correction to a public encoding of Canadian law is published. Earlier checkers missed real mistakes because they asked whether a rule "looked right". Check word by word against the official bilingual text below. Work from the text given. Do not browse X. This is a read-only review: change nothing and post nothing.
+
+For every rule check kind, actor, statement, conditions, overrides, quote and defLinks against the English and the French. Look hardest for: something the law says that the rule drops; something the rule says that the law does not; wider, narrower or vaguer wording; the wrong person or entity; a wrong amount, comparator, schedule or section number; a section number that points at the wrong instrument; a real difference between English and French that is ignored or misdescribed.
+
+Facts about the format, already checked: each job shows only some of the 44 rules, so never report a provision as missing because its rule is not shown. A statement and its conditions are read together, so a detail carried in either one is not missing. Definition rules always have actor "the Act" and section 29.1 is carried as a definition. Notes that something is a "named gap", "not encoded" or "marked debt", and the note that the $10,000 threshold stays prose, are required. Sections 32.1 and 35.1 do exempt from the record duties in 31, 32, 34 and 35. Inside the Regulations a bare section number means the Regulations.
+
+Answer format, one line per problem, most serious first:
+FAULT | <rule id> | <field> | <WRONG, MISSING or DOUBTFUL> | <exact words of the law> | <exact words of the rule> | <smallest correction>
+Use WRONG or MISSING only when the quoted law proves it. Then one line: CLEAN: <ids of every rule you checked and found no fault in>. Every rule id must appear in one list or the other.
+
+
+OFFICIAL TEXT
+[section 30] Regulations SOR/2002-184
+ENGLISH: 30 (1) A money services business shall report the following transactions and information to the Centre: (a) the receipt from a person or entity of an amount of $10,000 or more in cash in a single transaction, together with the information set out in Schedule 1; (b) the initiation, at the request of a person or entity, of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 2; (c) the final receipt of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 3; (d) the initiation, at the request of a person or entity, of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 2, if the money services business also finally receives or is to finally receive the electronic funds transfer; (e) the final receipt of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 3, if the money services business also initiated the electronic funds transfer; and (f) the receipt from a person or entity of an amount of $10,000 or more in virtual currency in a single transaction, together with the information set out in Schedule 4. (2) A money services business is not required to report the transaction and information under paragraph (1)(a) if the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body. SOR/2007-122, ss. 37, 76; SOR/2008-21, s. 6; SOR/2016-153, ss. 28, 81(F) SOR/2019-240, s. 28
+FRENCH: 30 (1) L’entreprise de services monétaires est tenue de déclarer au Centre : a) la réception d’une personne ou entité, au cours d’une seule opération, d’une somme en espèces de 10 000 $ ou plus ainsi que les renseignements prévus à l’annexe 1; b) le fait qu’elle a amorcé, au cours d’une seule opération, à la demande d’une personne ou entité, un télévirement international de 10 000 $ ou plus ainsi que les renseignements prévus à l’annexe 2; c) la réception à titre de destinataire, au cours d’une seule opération, d’un télévirement international de 10 000 $ ou plus ainsi que les renseignements prévus à l’annexe 3; d) le fait qu’elle a amorcé, au cours d’une seule opération, à la demande d’une personne ou entité, un télévirement international de 10 000 $ ou plus dont elle est ou sera également la destinataire ainsi que les renseignements prévus à l’annexe 2; e) la réception à titre de destinataire, au cours d’une seule opération, d’un télévirement international de 10 000 $ ou plus qu’elle a amorcé ainsi que les renseignements prévus à l’annexe 3; f) la réception, au cours d’une seule opération, d’une personne ou entité, d’une somme en monnaie virtuelle de 10 000 $ ou plus ainsi que les renseignements prévus à l’annexe 4. (2) L’entreprise de services monétaires n’est pas tenue de faire la déclaration visée à l’alinéa (1)a) si la somme est reçue d’une entité financière ou d’un organisme public, ou d’une personne qui agit pour le compte d’un client qui est une entité financière ou un organisme public. DORS/2007-122, art. 37 et 76; DORS/2008-21, art. 6; DORS/2016-153, art. 28 et 81(F) DORS/2019-240, art. 28
+
+[section 30] Regulations SOR/2002-184
+ENGLISH: 30 (1) A money services business shall report the following transactions and information to the Centre: (a) the receipt from a person or entity of an amount of $10,000 or more in cash in a single transaction, together with the information set out in Schedule 1; (b) the initiation, at the request of a person or entity, of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 2; (c) the final receipt of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 3; (d) the initiation, at the request of a person or entity, of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 2, if the money services business also finally receives or is to finally receive the electronic funds transfer; (e) the final receipt of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 3, if the money services business also initiated the electronic funds transfer; and (f) the receipt from a person or entity of an amount of $10,000 or more in virtual currency in a single transaction, together with the information set out in Schedule 4. (2) A money services business is not required to report the transaction and information under paragraph (1)(a) if the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body. SOR/2007-122, ss. 37, 76; SOR/2008-21, s. 6; SOR/2016-153, ss. 28, 81(F) SOR/2019-240, s. 28
+FRENCH: 30 (1) L’entreprise de services monétaires est tenue de déclarer au Centre : a) la réception d’une personne ou entité, au cours d’une seule opération, d’une somme en espèces de 10 000 $ ou plus ainsi que les renseignements prévus à l’annexe 1; b) le fait qu’elle a amorcé, au cours d’une seule opération, à la demande d’une personne ou entité, un télévirement international de 10 000 $ ou plus ainsi que les renseignements prévus à l’annexe 2; c) la réception à titre de destinataire, au cours d’une seule opération, d’un télévirement international de 10 000 $ ou plus ainsi que les renseignements prévus à l’annexe 3; d) le fait qu’elle a amorcé, au cours d’une seule opération, à la demande d’une personne ou entité, un télévirement international de 10 000 $ ou plus dont elle est ou sera également la destinataire ainsi que les renseignements prévus à l’annexe 2; e) la réception à titre de destinataire, au cours d’une seule opération, d’un télévirement international de 10 000 $ ou plus qu’elle a amorcé ainsi que les renseignements prévus à l’annexe 3; f) la réception, au cours d’une seule opération, d’une personne ou entité, d’une somme en monnaie virtuelle de 10 000 $ ou plus ainsi que les renseignements prévus à l’annexe 4. (2) L’entreprise de services monétaires n’est pas tenue de faire la déclaration visée à l’alinéa (1)a) si la somme est reçue d’une entité financière ou d’un organisme public, ou d’une personne qui agit pour le compte d’un client qui est une entité financière ou un organisme public. DORS/2007-122, art. 37 et 76; DORS/2008-21, art. 6; DORS/2016-153, art. 28 et 81(F) DORS/2019-240, art. 28
+
+[section 31] Regulations SOR/2002-184
+ENGLISH: 31 A money services business shall keep a large cash transaction record in respect of every amount of $10,000 or more in cash that they receive from a person or entity in a single transaction, unless the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body. SOR/2007-122, s. 38; SOR/2016-153, s. 29 SOR/2019-240, s. 28
+FRENCH: 31 L’entreprise de services monétaires tient un relevé d’opération importante en espèces à l’égard de toute somme en espèces de 10 000 $ ou plus qu’elle reçoit d’une personne ou entité au cours d’une seule opération, sauf celle qu’elle reçoit d’une entité financière ou d’un organisme public, ou d’une personne qui agit pour le compte d’un client qui est une entité financière ou un organisme public. DORS/2007-122, art. 38; DORS/2016-153, art. 29 DORS/2019-240, art. 28
+
+[section 32] Regulations SOR/2002-184
+ENGLISH: 32 A money services business shall keep a large virtual currency transaction record in respect of every amount of $10,000 or more in virtual currency that they receive from a person or entity in a single transaction, unless the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body. SOR/2007-122, s. 38; SOR/2016-153, s. 81(F) SOR/2019-240, s. 28
+FRENCH: 32 L’entreprise de services monétaires tient un relevé d’opération importante en monnaie virtuelle à l’égard de toute somme en monnaie virtuelle de 10 000 $ ou plus qu’elle reçoit d’une personne ou entité au cours d’une seule opération, sauf celle qu’elle reçoit d’une entité financière ou d’un organisme public, ou d’une personne qui agit pour le compte d’un client qui est une entité financière ou un organisme public. DORS/2007-122, art. 38; DORS/2016-153, art. 81(F) DORS/2019-240, art. 28
+
+[section 32.1] Regulations SOR/2002-184
+ENGLISH: 32.1 A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32 if the cash or virtual currency is received only for the purpose of transport (a) to or from a person or entity referred to in section 5 of the Act, if the transport is carried out at the request of such a person or entity and the cash or virtual currency is of an amount that is not declared to the money services business and that they cannot readily determine; (b) between the Bank of Canada and a person or entity in Canada; or (c) between two places of business of the same person or entity, if that person or entity is referred to in section 5 of the Act and the transport is carried out at their request. SOR/2023-193, s. 8
+FRENCH: 32.1 L’entreprise de services monétaires n’est pas tenue de faire la déclaration visée aux alinéas 30(1)a) ou f), ni de tenir le relevé visé aux articles 31 ou 32 si la somme est reçue uniquement afin d’être transportée, selon le cas : a) en provenance ou à destination d’une personne ou entité visée à l’article 5 de la Loi, si le transport est effectué à la demande d’une telle personne ou entité et si la somme est d’un montant qui n’est pas déclaré à l’entreprise de services monétaires et que cette dernière ne peut déterminer facilement; b) entre la Banque du Canada et une personne ou entité se trouvant au Canada; c) entre deux établissements d’une même personne ou entité, si cette personne ou entité est visée à l’article 5 de la Loi et si le transport est effectué à sa demande. DORS/2023-193, art. 8
+
+ENCODED RULES (JSON)
+[
+ {
+  "id": "PCMLTFR-30-1A",
+  "provision": "30(1)(a)",
+  "section": "30",
+  "kind": "duty",
+  "actor": "a money services business",
+  "statement": "Report receipt from a person or entity of at least $10,000 in cash in a single transaction to the Centre with Schedule 1 information. Schedule 1 is not encoded. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the amount received is $10,000 or more in cash",
+   "the receipt is from a person or entity in a single transaction",
+   "the report includes the information set out in Schedule 1"
+  ],
+  "overrides": [],
+  "quote": "the receipt from a person or entity of an amount of $10,000 or more in cash in a single transaction, together with the information set out in Schedule 1;",
+  "formula": null,
+  "amounts": [
+   [
+    "single transaction threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-CENTRE",
+   "PCMLTFR-D-CASH",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ },
+ {
+  "id": "PCMLTFR-30-1B",
+  "provision": "30(1)(b)",
+  "section": "30",
+  "kind": "duty",
+  "actor": "a money services business",
+  "statement": "Report initiation at the request of a person or entity of an international electronic funds transfer of at least $10,000 in a single transaction to the Centre with Schedule 2 information. Schedule 2 is not encoded. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the business initiates the transfer at the request of a person or entity",
+   "the international electronic funds transfer is $10,000 or more in a single transaction",
+   "the report includes the information set out in Schedule 2"
+  ],
+  "overrides": [],
+  "quote": "the initiation, at the request of a person or entity, of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 2;",
+  "formula": null,
+  "amounts": [
+   [
+    "single transaction threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-CENTRE",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY",
+   "PCMLTFR-D-INITIATION",
+   "PCMLTFR-D-IEFT"
+  ]
+ },
+ {
+  "id": "PCMLTFR-30-1C",
+  "provision": "30(1)(c)",
+  "section": "30",
+  "kind": "duty",
+  "actor": "a money services business",
+  "statement": "Report final receipt of an international electronic funds transfer of at least $10,000 in a single transaction to the Centre with Schedule 3 information. Schedule 3 is not encoded. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the business finally receives the international electronic funds transfer",
+   "the transfer is $10,000 or more in a single transaction",
+   "the report includes the information set out in Schedule 3"
+  ],
+  "overrides": [],
+  "quote": "the final receipt of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 3;",
+  "formula": null,
+  "amounts": [
+   [
+    "single transaction threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-CENTRE",
+   "PCMLTFR-D-FINAL-RECEIPT",
+   "PCMLTFR-D-IEFT"
+  ]
+ },
+ {
+  "id": "PCMLTFR-30-1D",
+  "provision": "30(1)(d)",
+  "section": "30",
+  "kind": "duty",
+  "actor": "a money services business",
+  "statement": "Report initiation of a qualifying international electronic funds transfer with Schedule 2 information when the business also finally receives or is to finally receive it, even though paragraph (b) also states an initiation report duty. Schedule 2 is not encoded. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the business initiates the transfer at the request of a person or entity",
+   "the international electronic funds transfer is $10,000 or more in a single transaction",
+   "the business also finally receives or is to finally receive the transfer",
+   "the report includes the information set out in Schedule 2"
+  ],
+  "overrides": [],
+  "quote": "the initiation, at the request of a person or entity, of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 2, if the money services business also finally receives or is to finally receive the electronic funds transfer;",
+  "formula": null,
+  "amounts": [
+   [
+    "single transaction threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-CENTRE",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY",
+   "PCMLTFR-D-INITIATION",
+   "PCMLTFR-D-FINAL-RECEIPT",
+   "PCMLTFR-D-IEFT",
+   "PCMLTFR-D-EFT"
+  ]
+ },
+ {
+  "id": "PCMLTFR-30-1E",
+  "provision": "30(1)(e)",
+  "section": "30",
+  "kind": "duty",
+  "actor": "a money services business",
+  "statement": "Report final receipt of a qualifying international electronic funds transfer with Schedule 3 information when the business also initiated it, even though paragraph (c) also states a final receipt report duty. Schedule 3 is not encoded. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the business finally receives the international electronic funds transfer",
+   "the transfer is $10,000 or more in a single transaction",
+   "the business also initiated the transfer",
+   "the report includes the information set out in Schedule 3"
+  ],
+  "overrides": [],
+  "quote": "the final receipt of an international electronic funds transfer of $10,000 or more in a single transaction, together with the information set out in Schedule 3, if the money services business also initiated the electronic funds transfer; and",
+  "formula": null,
+  "amounts": [
+   [
+    "single transaction threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-CENTRE",
+   "PCMLTFR-D-FINAL-RECEIPT",
+   "PCMLTFR-D-INITIATION",
+   "PCMLTFR-D-IEFT",
+   "PCMLTFR-D-EFT"
+  ]
+ },
+ {
+  "id": "PCMLTFR-30-1F",
+  "provision": "30(1)(f)",
+  "section": "30",
+  "kind": "duty",
+  "actor": "a money services business",
+  "statement": "Report receipt from a person or entity of at least $10,000 in virtual currency in a single transaction to the Centre with Schedule 4 information. Schedule 4 is not encoded. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the amount received is $10,000 or more in virtual currency",
+   "the receipt is from a person or entity in a single transaction",
+   "the report includes the information set out in Schedule 4"
+  ],
+  "overrides": [],
+  "quote": "the receipt from a person or entity of an amount of $10,000 or more in virtual currency in a single transaction, together with the information set out in Schedule 4.",
+  "formula": null,
+  "amounts": [
+   [
+    "single transaction threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-CENTRE",
+   "PCMLTFR-D-VIRTUAL-CURRENCY",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ },
+ {
+  "id": "PCMLTFR-30-2",
+  "provision": "30(2)",
+  "section": "30",
+  "kind": "exemption",
+  "actor": "a money services business",
+  "statement": "The paragraph 30(1)(a) cash report is not required when the amount comes from a financial entity or public body or from a person acting on behalf of such a client. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the amount is received from a financial entity or public body, or from a person acting on behalf of a client that is a financial entity or public body"
+  ],
+  "overrides": [
+   {
+    "kind": "exception",
+    "target": "30(1)(a)",
+    "words": "is not required to report the transaction and information under paragraph (1)(a)",
+    "note": "The exemption targets the encoded domestic cash receipt report.",
+    "targetEncoded": true
+   }
+  ],
+  "quote": "A money services business is not required to report the transaction and information under paragraph (1)(a) if the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body.",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-FINANCIAL-ENTITY",
+   "PCMLTFR-D-PUBLIC-BODY",
+   "PCMLTFR-D-CLIENT",
+   "PCMLTFR-D-PERSON"
+  ]
+ },
+ {
+  "id": "PCMLTFR-31",
+  "provision": "31",
+  "section": "31",
+  "kind": "duty",
+  "actor": "a money services business",
+  "statement": "Keep a large cash transaction record for each amount of at least $10,000 in cash received from a person or entity in a single transaction, subject to the stated source exclusion and the section 32.1 transport exemptions. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the amount is $10,000 or more in cash",
+   "the business receives it from a person or entity in a single transaction",
+   "the amount is not received from a financial entity or public body or from a person acting on behalf of such a client"
+  ],
+  "overrides": [
+   {
+    "kind": "exception",
+    "target": "receipt from a financial entity or public body or from a person acting for such a client",
+    "words": "unless the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body",
+    "note": "The excluded source category is a fact pattern, not an encoded provision.",
+    "targetEncoded": false
+   }
+  ],
+  "quote": "A money services business shall keep a large cash transaction record in respect of every amount of $10,000 or more in cash that they receive from a person or entity in a single transaction, unless the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body.",
+  "formula": null,
+  "amounts": [
+   [
+    "large cash threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-LARGE-CASH-RECORD",
+   "PCMLTFR-D-CASH",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY",
+   "PCMLTFR-D-FINANCIAL-ENTITY",
+   "PCMLTFR-D-PUBLIC-BODY",
+   "PCMLTFR-D-CLIENT",
+   "PCMLTFR-D-PERSON"
+  ]
+ },
+ {
+  "id": "PCMLTFR-32",
+  "provision": "32",
+  "section": "32",
+  "kind": "duty",
+  "actor": "a money services business",
+  "statement": "Keep a large virtual currency transaction record for each amount of at least $10,000 in virtual currency received from a person or entity in a single transaction, subject to the stated source exclusion and the section 32.1 transport exemptions. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the amount is $10,000 or more in virtual currency",
+   "the business receives it from a person or entity in a single transaction",
+   "the amount is not received from a financial entity or public body or from a person acting on behalf of such a client"
+  ],
+  "overrides": [
+   {
+    "kind": "exception",
+    "target": "receipt from a financial entity or public body or from a person acting for such a client",
+    "words": "unless the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body",
+    "note": "The excluded source category is a fact pattern, not an encoded provision.",
+    "targetEncoded": false
+   }
+  ],
+  "quote": "A money services business shall keep a large virtual currency transaction record in respect of every amount of $10,000 or more in virtual currency that they receive from a person or entity in a single transaction, unless the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body.",
+  "formula": null,
+  "amounts": [
+   [
+    "large virtual currency threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-LARGE-VC-RECORD",
+   "PCMLTFR-D-VIRTUAL-CURRENCY",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY",
+   "PCMLTFR-D-FINANCIAL-ENTITY",
+   "PCMLTFR-D-PUBLIC-BODY",
+   "PCMLTFR-D-CLIENT",
+   "PCMLTFR-D-PERSON"
+  ]
+ },
+ {
+  "id": "PCMLTFR-32.1-A",
+  "provision": "32.1(a)",
+  "section": "32.1",
+  "kind": "exemption",
+  "actor": "a money services business",
+  "statement": "The money services business need not make the section 30 cash or virtual currency receipt reports or keep the section 31 or 32 records when the stated transport conditions hold. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the cash or virtual currency is received only for transport to or from a person or entity referred to in section 5 of the Act",
+   "that person or entity requests the transport",
+   "the amount is not declared to the money services business and the business cannot readily determine it"
+  ],
+  "overrides": [
+   {
+    "kind": "exception",
+    "target": "30(1)(a)",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "One transport exemption phrase displaces both receipt reports and both transaction record duties. Each target is encoded in this block.",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "30(1)(f)",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "31",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "32",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "",
+    "targetEncoded": true
+   }
+  ],
+  "quote": "to or from a person or entity referred to in section 5 of the Act, if the transport is carried out at the request of such a person or entity and the cash or virtual currency is of an amount that is not declared to the money services business and that they cannot readily determine;",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-CASH",
+   "PCMLTFR-D-VIRTUAL-CURRENCY",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY",
+   "PCMLTFR-D-ACT"
+  ]
+ },
+ {
+  "id": "PCMLTFR-32.1-B",
+  "provision": "32.1(b)",
+  "section": "32.1",
+  "kind": "exemption",
+  "actor": "a money services business",
+  "statement": "The money services business need not make the section 30 cash or virtual currency receipt reports or keep the section 31 or 32 records when the stated transport conditions hold. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the cash or virtual currency is received only for transport between the Bank of Canada and a person or entity in Canada"
+  ],
+  "overrides": [
+   {
+    "kind": "exception",
+    "target": "30(1)(a)",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "One transport exemption phrase displaces both receipt reports and both transaction record duties. Each target is encoded in this block.",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "30(1)(f)",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "31",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "32",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "",
+    "targetEncoded": true
+   }
+  ],
+  "quote": "between the Bank of Canada and a person or entity in Canada; or",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-CASH",
+   "PCMLTFR-D-VIRTUAL-CURRENCY",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ },
+ {
+  "id": "PCMLTFR-32.1-C",
+  "provision": "32.1(c)",
+  "section": "32.1",
+  "kind": "exemption",
+  "actor": "a money services business",
+  "statement": "The money services business need not make the section 30 cash or virtual currency receipt reports or keep the section 31 or 32 records when the stated transport conditions hold. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the cash or virtual currency is received only for transport between two places of business of the same person or entity",
+   "that person or entity is referred to in section 5 of the Act and requests the transport"
+  ],
+  "overrides": [
+   {
+    "kind": "exception",
+    "target": "30(1)(a)",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "One transport exemption phrase displaces both receipt reports and both transaction record duties. Each target is encoded in this block.",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "30(1)(f)",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "31",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "32",
+    "words": "A money services business is not required to report the transaction or information referred to in paragraph 30(1)(a) or (f) or to keep the record referred to in section 31 or 32",
+    "note": "",
+    "targetEncoded": true
+   }
+  ],
+  "quote": "between two places of business of the same person or entity, if that person or entity is referred to in section 5 of the Act and the transport is carried out at their request.",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-MSB",
+   "PCMLTFR-D-CASH",
+   "PCMLTFR-D-VIRTUAL-CURRENCY",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY",
+   "PCMLTFR-D-ACT"
+  ]
+ }
+]
+
+All definition ids that exist: PCMLTFR-D-ACT, PCMLTFR-D-CASH, PCMLTFR-D-CENTRE, PCMLTFR-D-CLIENT, PCMLTFR-D-CPS, PCMLTFR-D-EFT, PCMLTFR-D-ENTITY, PCMLTFR-D-FINAL-RECEIPT, PCMLTFR-D-FINANCIAL-ENTITY, PCMLTFR-D-FMSB, PCMLTFR-D-INITIATION, PCMLTFR-D-IEFT, PCMLTFR-D-LARGE-CASH-RECORD, PCMLTFR-D-LARGE-VC-RECORD, PCMLTFR-D-MSB, PCMLTFR-D-PERSON, PCMLTFR-D-PRESCRIBED, PCMLTFR-D-PUBLIC-BODY, PCMLTFR-D-VIRTUAL-CURRENCY

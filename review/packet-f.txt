@@ -1,0 +1,300 @@
+You are the last independent checker before a correction to a public encoding of Canadian law is published. Earlier checkers missed real mistakes because they asked whether a rule "looked right". Check word by word against the official bilingual text below. Work from the text given. Do not browse X. This is a read-only review: change nothing and post nothing.
+
+For every rule check kind, actor, statement, conditions, overrides, quote and defLinks against the English and the French. Look hardest for: something the law says that the rule drops; something the rule says that the law does not; wider, narrower or vaguer wording; the wrong person or entity; a wrong amount, comparator, schedule or section number; a section number that points at the wrong instrument; a real difference between English and French that is ignored or misdescribed.
+
+Facts about the format, already checked: each job shows only some of the 44 rules, so never report a provision as missing because its rule is not shown. A statement and its conditions are read together, so a detail carried in either one is not missing. Definition rules always have actor "the Act" and section 29.1 is carried as a definition. Notes that something is a "named gap", "not encoded" or "marked debt", and the note that the $10,000 threshold stays prose, are required. Sections 32.1 and 35.1 do exempt from the record duties in 31, 32, 34 and 35. Inside the Regulations a bare section number means the Regulations.
+
+Answer format, one line per problem, most serious first:
+FAULT | <rule id> | <field> | <WRONG, MISSING or DOUBTFUL> | <exact words of the law> | <exact words of the rule> | <smallest correction>
+Use WRONG or MISSING only when the quoted law proves it. Then one line: CLEAN: <ids of every rule you checked and found no fault in>. Every rule id must appear in one list or the other.
+
+
+OFFICIAL TEXT
+[D-ACT] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: Act means the Proceeds of Crime (Money Laundering) and Terrorist Financing Act . ( Loi )
+FRENCH: Loi La Loi sur le recyclage des produits de la criminalité et le financement des activités terroristes . ( Act )
+
+[D-CASH] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: cash means coins referred to in section 7 of the Currency Act , notes issued by the Bank of Canada under the Bank of Canada Act that are intended for circulation in Canada or coins or bank notes of countries other than Canada. ( espèces )
+FRENCH: espèces Pièces de monnaie visées à l’article 7 de la Loi sur la monnaie , billets émis aux fins de circulation au Canada par la Banque du Canada en vertu de la Loi sur la Banque du Canada ou pièces de monnaie ou billets de banque d’un pays étranger. ( cash )
+
+[D-CENTRE] Act P-24.501 s. 2(1)
+ENGLISH: Centre means the Financial Transactions and Reports Analysis Centre of Canada established by section 41. ( Centre )
+FRENCH: Centre Le Centre d’analyse des opérations et déclarations financières du Canada constitué par l’article 41. ( Centre )
+
+[D-CLIENT] Act P-24.501 s. 2(1)
+ENGLISH: client includes a person or entity that engages in a financial transaction with another person or entity. ( client )
+FRENCH: client S’entend notamment de toute personne ou entité qui se livre à une opération financière avec une autre personne ou entité. ( client )
+
+[D-CPS] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: crowdfunding platform services means the provision and maintenance of a crowdfunding platform for use by other persons or entities to raise funds or virtual currency for themselves or for persons or entities specified by them. ( services de plateforme de sociofinancement )
+FRENCH: services de plateforme de sociofinancement La fourniture et la maintenance d’une plateforme de sociofinancement destinée à être utilisée par d’autres personnes ou entités afin de recueillir des fonds ou de la monnaie virtuelle pour leur propre compte ou au bénéfice de personnes ou entités qu’elles désignent. ( crowdfunding platform services )
+
+[D-ENTITY] Act P-24.501 s. 2(1)
+ENGLISH: entity means a body corporate, a trust, a partnership, a fund or an unincorporated association or organization. ( entité )
+FRENCH: entité Personne morale, fiducie, société de personnes ou fonds, ou organisation ou association non dotée de la personnalité morale. ( entity )
+
+[D-PERSON] Act P-24.501 s. 2(1)
+ENGLISH: person means an individual. ( personne )
+FRENCH: personne S’entend d’un particulier. ( person )
+
+[D-PRESCRIBED] Act P-24.501 s. 2(1)
+ENGLISH: prescribed means prescribed by regulations made by the Governor in Council. ( Version anglaise seulement )
+FRENCH: NOT FOUND
+
+[section 29.1] Regulations SOR/2002-184
+ENGLISH: 29.1 For the purposes of subparagraphs 5(h)(v) and (h.1)(v) of the Act, crowdfunding platform services and cheque-cashing services are prescribed services. SOR/2022-76, s. 2 SOR/2025-68, s. 4
+FRENCH: 29.1 Sont visés, pour l’application des sous-alinéas 5h)(v) et h.1)(v) de la Loi, les services de plateforme de sociofinancement et les services d’encaissement de chèques. DORS/2022-76, art. 2 DORS/2025-68, art. 4
+
+[D-EFT] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: electronic funds transfer means the transmission — by any electronic, magnetic or optical means — of instructions for the transfer of funds, including a transmission of instructions that is initiated and finally received by the same person or entity. In the case of SWIFT messages, only SWIFT MT-103 messages and their equivalent are included. It does not include a transmission of instructions for the transfer of funds (a) [Repealed, SOR/2022-76, s. 1] (b) that involves the beneficiary withdrawing cash from their account; (c) that is carried out by means of a direct deposit or a pre-authorized debit; (d) that is carried out by cheque imaging and presentment; (e) that is both initiated and finally received by persons or entities that are acting to clear or settle payment obligations between themselves; or (f) that is initiated or finally received by a person or entity referred to in paragraphs 5(a) to (h.1) of the Act for the purpose of internal treasury management, including the management of their financial assets and liabilities, if one of the parties to the transaction is a subsidiary of the other or if they are subsidiaries of the same corporation. ( télévirement )
+FRENCH: télévirement Transmission par voie électronique, magnétique ou optique d’instructions pour le transfert de fonds y compris la transmission d’instructions amorcée et reçue à titre de destinataire par la même personne ou entité. Dans le cas des messages SWIFT, seuls les messages SWIFT MT-103 et leurs équivalents sont visés par la présente définition. Est exclue de la présente définition la transmission d’instructions pour le transfert de fonds : a) [Abrogé, DORS/2022-76, art. 1] b) qui implique que le bénéficiaire retire des espèces de son propre compte; c) qui est effectuée au moyen d’un dépôt direct ou d’un débit préautorisé; d) qui est effectuée par imagerie et présentation de chèques; e) qui est amorcée et reçue à titre de destinataire par des personnes ou entités qui agissent en vue de compenser ou de régler des obligations de paiement entre elles; f) qui est amorcée ou reçue à titre de destinataire par une personne ou une entité visée aux alinéas 5a) à h.1) de la Loi en vue de la gestion de la trésorerie interne, y compris la gestion de ses actifs et passifs financiers, si une partie à l’opération est une filiale de l’autre ou si elles sont des filiales de la même société. ( electronic funds transfer )
+
+[D-IEFT] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: international electronic funds transfer means an electronic funds transfer other than for the transfer of funds within Canada. ( télévirement international )
+FRENCH: télévirement international Télévirement, sauf celui pour le transfert de fonds à l’intérieur du Canada. ( international electronic funds transfer )
+
+[D-INITIATION] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: initiation , in respect of an electronic funds transfer, means the first transmission of the instructions for the transfer of funds. ( amorcer )
+FRENCH: amorcer S’entend, à l’égard d’un télévirement, du fait de transmettre pour la première fois les instructions pour le transfert des fonds. ( initiation )
+
+[D-FINAL-RECEIPT] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: final receipt , in respect of an electronic funds transfer, means the receipt of the instructions by the person or entity that is to make the remittance to a beneficiary. ( destinataire )
+FRENCH: destinataire S’agissant d’un télévirement, la personne ou entité qui reçoit les instructions et qui effectuera la remise au bénéficiaire. ( final receipt )
+
+ENCODED RULES (JSON)
+[
+ {
+  "id": "PCMLTFR-D-ACT",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Act means the Proceeds of Crime (Money Laundering) and Terrorist Financing Act.",
+  "conditions": [],
+  "overrides": [],
+  "quote": "Act means the Proceeds of Crime (Money Laundering) and Terrorist Financing Act",
+  "formula": null,
+  "amounts": [],
+  "defLinks": []
+ },
+ {
+  "id": "PCMLTFR-D-CASH",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Cash means Currency Act coins, Bank of Canada notes intended for circulation in Canada, or coins or bank notes of other countries. The referenced Currency Act and Bank of Canada Act provisions are not encoded.",
+  "conditions": [],
+  "overrides": [],
+  "quote": "cash means coins referred to in section 7 of the Currency Act , notes issued by the Bank of Canada under the Bank of Canada Act that are intended for circulation in Canada or coins or bank notes of countries other than Canada",
+  "formula": null,
+  "amounts": [],
+  "defLinks": []
+ },
+ {
+  "id": "PCMLTFR-D-CENTRE",
+  "provision": "2(1)",
+  "section": "2",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Centre means the Financial Transactions and Reports Analysis Centre of Canada established by section 41. Section 41 is not encoded in this block.",
+  "conditions": [],
+  "overrides": [],
+  "quote": "Centre means the Financial Transactions and Reports Analysis Centre of Canada established by section 41",
+  "formula": null,
+  "amounts": [],
+  "defLinks": []
+ },
+ {
+  "id": "PCMLTFR-D-CLIENT",
+  "provision": "2(1)",
+  "section": "2",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Client includes a person or entity that engages in a financial transaction with another person or entity. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the person or entity engages in a financial transaction with another person or entity"
+  ],
+  "overrides": [],
+  "quote": "client includes a person or entity that engages in a financial transaction with another person or entity",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-CPS",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Crowdfunding platform services means providing and maintaining a crowdfunding platform for others to raise funds or virtual currency for themselves or specified persons or entities. The nested crowdfunding platform and funds definitions are named gaps. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the service is provision and maintenance of a crowdfunding platform for use by other persons or entities",
+   "the purpose is raising funds or virtual currency for those users or persons or entities they specify"
+  ],
+  "overrides": [],
+  "quote": "crowdfunding platform services means the provision and maintenance of a crowdfunding platform for use by other persons or entities to raise funds or virtual currency for themselves or for persons or entities specified by them",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY",
+   "PCMLTFR-D-VIRTUAL-CURRENCY"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-ENTITY",
+  "provision": "2(1)",
+  "section": "2",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Entity means a body corporate, trust, partnership, fund, or unincorporated association or organization. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the thing is a body corporate, trust, partnership, fund, or unincorporated association or organization"
+  ],
+  "overrides": [],
+  "quote": "entity means a body corporate, a trust, a partnership, a fund or an unincorporated association or organization",
+  "formula": null,
+  "amounts": [],
+  "defLinks": []
+ },
+ {
+  "id": "PCMLTFR-D-PERSON",
+  "provision": "2(1)",
+  "section": "2",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Person means an individual. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the person is an individual"
+  ],
+  "overrides": [],
+  "quote": "person means an individual",
+  "formula": null,
+  "amounts": [],
+  "defLinks": []
+ },
+ {
+  "id": "PCMLTFR-D-PRESCRIBED",
+  "provision": "2(1)",
+  "section": "2",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Prescribed means prescribed by regulations made by the Governor in Council. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the prescription is made by regulations made by the Governor in Council"
+  ],
+  "overrides": [],
+  "quote": "prescribed means prescribed by regulations made by the Governor in Council",
+  "formula": null,
+  "amounts": [],
+  "defLinks": []
+ },
+ {
+  "id": "PCMLTFR-29.1",
+  "provision": "29.1",
+  "section": "29.1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "For Act subparagraphs 5(h)(v) and (h.1)(v), crowdfunding platform services and cheque-cashing services are prescribed services. This scope provision is carried as a definition of prescribed services. Cheque-cashing services has no definition in regulation section 1 or Act section 2.",
+  "conditions": [],
+  "overrides": [],
+  "quote": "For the purposes of subparagraphs 5(h)(v) and (h.1)(v) of the Act, crowdfunding platform services and cheque-cashing services are prescribed services.",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-ACT",
+   "PCMLTFR-D-CPS",
+   "PCMLTFR-D-PRESCRIBED"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-EFT",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Electronic funds transfer means electronic, magnetic, or optical transmission of instructions to transfer funds, including transmission initiated and finally received by the same person or entity, with the stated SWIFT limitation and exclusions. Repealed paragraph (a) carries no rule. The nested funds and SWIFT definitions are named gaps. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "a transmission of instructions that is initiated and finally received by the same person or entity is included",
+   "in the case of SWIFT messages, only SWIFT MT-103 messages and their equivalent are included",
+   "paragraph (b) excludes a transmission that involves the beneficiary withdrawing cash from their account",
+   "paragraph (c) excludes a transmission that is carried out by means of a direct deposit or a pre-authorized debit",
+   "paragraph (d) excludes a transmission that is carried out by cheque imaging and presentment",
+   "paragraph (e) excludes a transmission that is both initiated and finally received by persons or entities that are acting to clear or settle payment obligations between themselves",
+   "paragraph (f) excludes a transmission that is initiated or finally received by a person or entity referred to in paragraphs 5(a) to (h.1) of the Act for the purpose of internal treasury management, including the management of their financial assets and liabilities, if one of the parties to the transaction is a subsidiary of the other or if they are subsidiaries of the same corporation"
+  ],
+  "overrides": [],
+  "quote": "electronic funds transfer means the transmission",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-ACT",
+   "PCMLTFR-D-CASH",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-IEFT",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "International electronic funds transfer means an electronic funds transfer other than one for the transfer of funds within Canada. The nested funds definition is a named gap. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the electronic funds transfer is not for the transfer of funds within Canada"
+  ],
+  "overrides": [],
+  "quote": "international electronic funds transfer means an electronic funds transfer other than for the transfer of funds within Canada",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-EFT"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-INITIATION",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Initiation, for an electronic funds transfer, means the first transmission of the instructions for the transfer of funds. The nested funds definition is a named gap. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the transmission is the first transmission of the instructions for the transfer of funds"
+  ],
+  "overrides": [],
+  "quote": "initiation , in respect of an electronic funds transfer, means the first transmission of the instructions for the transfer of funds",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-EFT"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-FINAL-RECEIPT",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Final receipt, for an electronic funds transfer, means receipt of the instructions by the person or entity that is to remit to a beneficiary. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the recipient is the person or entity that is to make the remittance to a beneficiary"
+  ],
+  "overrides": [],
+  "quote": "final receipt , in respect of an electronic funds transfer, means the receipt of the instructions by the person or entity that is to make the remittance to a beneficiary",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-EFT",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ }
+]
+
+All definition ids that exist: PCMLTFR-D-ACT, PCMLTFR-D-CASH, PCMLTFR-D-CENTRE, PCMLTFR-D-CLIENT, PCMLTFR-D-CPS, PCMLTFR-D-EFT, PCMLTFR-D-ENTITY, PCMLTFR-D-FINAL-RECEIPT, PCMLTFR-D-FINANCIAL-ENTITY, PCMLTFR-D-FMSB, PCMLTFR-D-INITIATION, PCMLTFR-D-IEFT, PCMLTFR-D-LARGE-CASH-RECORD, PCMLTFR-D-LARGE-VC-RECORD, PCMLTFR-D-MSB, PCMLTFR-D-PERSON, PCMLTFR-D-PRESCRIBED, PCMLTFR-D-PUBLIC-BODY, PCMLTFR-D-VIRTUAL-CURRENCY
