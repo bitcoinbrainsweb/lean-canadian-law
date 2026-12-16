@@ -1,0 +1,144 @@
+You are the last independent checker before a correction to a public encoding of Canadian law is published. Earlier checkers missed real mistakes because they asked whether a rule "looked right". Check word by word against the official bilingual text below. Work from the text given. Do not browse X. This is a read-only review: change nothing and post nothing.
+
+For every rule check kind, actor, statement, conditions, overrides, quote and defLinks against the English and the French. Look hardest for: something the law says that the rule drops; something the rule says that the law does not; wider, narrower or vaguer wording; the wrong person or entity; a wrong amount, comparator, schedule or section number; a section number that points at the wrong instrument; a real difference between English and French that is ignored or misdescribed.
+
+Facts about the format, already checked: each job shows only some of the 44 rules, so never report a provision as missing because its rule is not shown. A statement and its conditions are read together, so a detail carried in either one is not missing. Definition rules always have actor "the Act" and section 29.1 is carried as a definition. Notes that something is a "named gap", "not encoded" or "marked debt", and the note that the $10,000 threshold stays prose, are required. Sections 32.1 and 35.1 do exempt from the record duties in 31, 32, 34 and 35. Inside the Regulations a bare section number means the Regulations.
+
+Answer format, one line per problem, most serious first:
+FAULT | <rule id> | <field> | <WRONG, MISSING or DOUBTFUL> | <exact words of the law> | <exact words of the rule> | <smallest correction>
+Use WRONG or MISSING only when the quoted law proves it. Then one line: CLEAN: <ids of every rule you checked and found no fault in>. Every rule id must appear in one list or the other.
+
+
+OFFICIAL TEXT
+[D-FINANCIAL-ENTITY] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: financial entity means (a) an entity that is referred to in any of paragraphs 5(a), (b) and (d) to (f) of the Act; (b) a financial services cooperative; (c) a life insurance company, or an entity that is a life insurance broker or agent, in respect of loans or prepaid payment products that it offers to the public and accounts that it maintains with respect to those loans or prepaid payment products, other than (i) loans that are made by the insurer to a policy holder if the insured person has a terminal illness that significantly reduces their life expectancy and the loan is secured by the value of an insurance policy; (ii) loans that are made by the insurer to the policy holder for the sole purpose of funding the life insurance policy; and (iii) advance payments to which the policy holder is entitled that are made to them by the insurer; (d) a credit union central when it offers financial services to a person, or to an entity that is not a member of that credit union central; and (e) a department, or an entity that is an agent of His Majesty in right of Canada or an agent or mandatary of His Majesty in right of a province, when it carries out an activity referred to in section 76. ( entité financière )
+FRENCH: entité financière S’entend : a) de l’entité visée à l’un ou l’autre des alinéas 5a), b) et d) à f) de la Loi; b) de la coopérative de services financiers; c) de la société d’assurance-vie, ou de l’entité qui est un représentant d’assurance-vie, à l’égard des prêts ou des produits de paiement prépayés qu’elle offre au public et des comptes qu’elle tient à l’égard de ces prêts ou de ces produits de paiement prépayés, à l’exclusion : (i) des prêts consentis par l’assureur au titulaire d’une police, si la personne assurée a une maladie en phase terminale qui réduit considérablement son espérance de vie et que le prêt est garanti par la valeur d’une police d’assurance, (ii) des prêts consentis par l’assureur au titulaire d’une police dans le seul but de financer la police d’assurance-vie, (iii) des avances consenties par l’assureur au titulaire d’une police auxquelles ce dernier a droit; d) de la centrale de caisses de crédit, lorsqu’elle offre des services financiers à une entité qui n’est pas l’un de ses membres, ou à une personne; e) du ministère ou de l’entité qui est un mandataire de Sa Majesté du chef du Canada ou d’une province, lorsqu’il exerce une activité visée à l’article 76. ( financial entity )
+
+[D-PUBLIC-BODY] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: public body means (a) a department or an agent of His Majesty in right of Canada or an agent or mandatary of His Majesty in right of a province; (b) an incorporated city or town, village, metropolitan authority, township, district, county, rural municipality or other incorporated municipal body in Canada or an agent or mandatary in Canada of any of them; and (c) an organization that operates a public hospital and that is designated by the Minister of National Revenue as a hospital authority under the Excise Tax Act , or an agent or mandatary of such an organization. ( organisme public )
+FRENCH: organisme public S’entend : a) d’un ministère ou d’un mandataire de Sa Majesté du chef du Canada ou d’une province; b) d’une administration métropolitaine, d’une ville, d’un village, d’un canton, d’un district, d’un comté ou d’une municipalité rurale constitué en personne morale ou d’un autre organisme municipal au Canada ainsi constitué, ou d’un mandataire de ceux-ci au Canada; c) d’une institution qui exploite un hôpital public et qui est désignée comme administration hospitalière par le ministre du Revenu national aux termes de la Loi sur la taxe d’accise , ou de tout mandataire de celle-ci. ( public body )
+
+[D-FMSB] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: foreign money services business means a person or entity referred to in paragraph 5(h.1) of the Act. ( entreprise de services monétaires étrangère )
+FRENCH: entreprise de services monétaires étrangère Personne ou entité visée à l’alinéa 5h.1) de la Loi. ( foreign money services business )
+
+[D-MSB] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: money services business means a person or entity referred to in paragraph 5(h) of the Act. ( entreprise de services monétaires )
+FRENCH: entreprise de services monétaires Personne ou entité visée à l’alinéa 5h) de la Loi. ( money services business )
+
+[D-VIRTUAL-CURRENCY] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: virtual currency means (a) a digital representation of value that can be used for payment or investment purposes, that is not a fiat currency and that can be readily exchanged for funds or for another virtual currency that can be readily exchanged for funds; or (b) a private key of a cryptographic system that enables a person or entity to have access to a digital representation of value referred to in paragraph (a). ( monnaie virtuelle )
+FRENCH: monnaie virtuelle S’entend : a) de la représentation numérique de valeur pouvant être utilisée comme mode de paiement ou à titre de placement, qui n’est pas une monnaie fiduciaire et qui peut être facilement échangée contre des fonds ou contre une autre monnaie virtuelle qui peut être facilement échangée contre des fonds; b) de la clé privée d’un système de chiffrement permettant à une personne ou entité d’avoir accès à une telle représentation numérique de valeur. ( virtual currency )
+
+ENCODED RULES (JSON)
+[
+ {
+  "id": "PCMLTFR-D-FINANCIAL-ENTITY",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Financial entity means an entity referred to in any of paragraphs 5(a), (b) and (d) to (f) of the Act; a financial services cooperative; a life insurance company, or an entity that is a life insurance broker or agent, in respect of loans or prepaid payment products that it offers to the public and accounts that it maintains with respect to those loans or prepaid payment products, other than the loans and advance payments described in subparagraphs (c)(i) to (iii); a credit union central when it offers financial services to a person, or to an entity that is not a member of that credit union central; and a department, or an entity that is an agent of His Majesty in right of Canada or an agent or mandatary of His Majesty in right of a province, when it carries out an activity referred to in section 76 of the Regulations. Nested financial services cooperative, life insurance company, life insurance broker or agent, credit union central, and prepaid payment product definitions, paragraphs 5(a), (b) and (d) to (f) of the Act, and section 76 of the Regulations are named gaps. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "paragraph (a) includes an entity that is referred to in any of paragraphs 5(a), (b) and (d) to (f) of the Act",
+   "paragraph (b) includes a financial services cooperative",
+   "paragraph (c) includes a life insurance company, or an entity that is a life insurance broker or agent, in respect of loans or prepaid payment products that it offers to the public and accounts that it maintains with respect to those loans or prepaid payment products",
+   "paragraph (c)(i) excludes loans that are made by the insurer to a policy holder if the insured person has a terminal illness that significantly reduces their life expectancy and the loan is secured by the value of an insurance policy",
+   "paragraph (c)(ii) excludes loans that are made by the insurer to the policy holder for the sole purpose of funding the life insurance policy",
+   "paragraph (c)(iii) excludes advance payments to which the policy holder is entitled that are made to them by the insurer",
+   "paragraph (d) includes a credit union central when it offers financial services to a person, or to an entity that is not a member of that credit union central",
+   "paragraph (e) includes a department, or an entity that is an agent of His Majesty in right of Canada or an agent or mandatary of His Majesty in right of a province, when it carries out an activity referred to in section 76"
+  ],
+  "overrides": [],
+  "quote": "financial entity means (a) an entity that is referred to in any of paragraphs 5(a), (b) and (d) to (f) of the Act;",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-ACT",
+   "PCMLTFR-D-ENTITY",
+   "PCMLTFR-D-PERSON"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-PUBLIC-BODY",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Public body means a department or an agent of His Majesty in right of Canada or an agent or mandatary of His Majesty in right of a province, an incorporated municipal body in Canada or its agent or mandatary in Canada, or an organization that operates a public hospital and is designated by the Minister of National Revenue as a hospital authority, or its agent or mandatary. The Excise Tax Act hospital-authority designation is not encoded. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "paragraph (a) covers a department or an agent of His Majesty in right of Canada or an agent or mandatary of His Majesty in right of a province",
+   "paragraph (b) covers an incorporated city or town, village, metropolitan authority, township, district, county, rural municipality or other incorporated municipal body in Canada or an agent or mandatary in Canada of any of them",
+   "paragraph (c) covers an organization that operates a public hospital and that is designated by the Minister of National Revenue as a hospital authority under the Excise Tax Act, or an agent or mandatary of such an organization"
+  ],
+  "overrides": [],
+  "quote": "public body means (a) a department or an agent of His Majesty in right of Canada or an agent or mandatary of His Majesty in right of a province;",
+  "formula": null,
+  "amounts": [],
+  "defLinks": []
+ },
+ {
+  "id": "PCMLTFR-D-FMSB",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Foreign money services business means a person or entity referred to in Act paragraph 5(h.1). That Act paragraph is not encoded in this block. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the person or entity is referred to in Act paragraph 5(h.1)"
+  ],
+  "overrides": [],
+  "quote": "foreign money services business means a person or entity referred to in paragraph 5(h.1) of the Act",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-ACT",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-MSB",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Money services business means a person or entity referred to in Act paragraph 5(h). That Act paragraph is not encoded in this block. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "the person or entity is referred to in Act paragraph 5(h)"
+  ],
+  "overrides": [],
+  "quote": "money services business means a person or entity referred to in paragraph 5(h) of the Act",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-ACT",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-VIRTUAL-CURRENCY",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Virtual currency means a digital representation of value that can be used for payment or investment purposes, that is not a fiat currency and that can be readily exchanged for funds or for another virtual currency that can be readily exchanged for funds, or a private key of a cryptographic system that enables a person or entity to have access to such a digital representation of value. Nested fiat currency and funds definitions are named gaps. Prose conditions are marked debt under Design Plan v2.",
+  "conditions": [
+   "paragraph (a) covers a digital representation of value that can be used for payment or investment purposes",
+   "the digital representation is not a fiat currency",
+   "the digital representation can be readily exchanged for funds or for another virtual currency that can be readily exchanged for funds",
+   "paragraph (b) covers a private key of a cryptographic system that enables a person or entity to have access to a digital representation of value referred to in paragraph (a)"
+  ],
+  "overrides": [],
+  "quote": "virtual currency means (a) a digital representation of value that can be used for payment or investment purposes, that is not a fiat currency and that can be readily exchanged for funds or for another virtual currency that can be readily exchanged for funds;",
+  "formula": null,
+  "amounts": [],
+  "defLinks": [
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ }
+]
+
+All definition ids that exist: PCMLTFR-D-ACT, PCMLTFR-D-CASH, PCMLTFR-D-CENTRE, PCMLTFR-D-CLIENT, PCMLTFR-D-CPS, PCMLTFR-D-EFT, PCMLTFR-D-ENTITY, PCMLTFR-D-FINAL-RECEIPT, PCMLTFR-D-FINANCIAL-ENTITY, PCMLTFR-D-FMSB, PCMLTFR-D-INITIATION, PCMLTFR-D-IEFT, PCMLTFR-D-LARGE-CASH-RECORD, PCMLTFR-D-LARGE-VC-RECORD, PCMLTFR-D-MSB, PCMLTFR-D-PERSON, PCMLTFR-D-PRESCRIBED, PCMLTFR-D-PUBLIC-BODY, PCMLTFR-D-VIRTUAL-CURRENCY

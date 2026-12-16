@@ -1,0 +1,107 @@
+You are the last independent checker before a correction to a public encoding of Canadian law is published. Earlier checkers missed real mistakes because they asked whether a rule "looked right". Check word by word against the official bilingual text below. Work from the text given. Do not browse X. This is a read-only review: change nothing and post nothing.
+
+For every rule check kind, actor, statement, conditions, overrides, quote and defLinks against the English and the French. Look hardest for: something the law says that the rule drops; something the rule says that the law does not; wider, narrower or vaguer wording; the wrong person or entity; a wrong amount, comparator, schedule or section number; a section number that points at the wrong instrument; a real difference between English and French that is ignored or misdescribed.
+
+Facts about the format, already checked: each job shows only some of the 44 rules, so never report a provision as missing because its rule is not shown. A statement and its conditions are read together, so a detail carried in either one is not missing. Definition rules always have actor "the Act" and section 29.1 is carried as a definition. Notes that something is a "named gap", "not encoded" or "marked debt", and the note that the $10,000 threshold stays prose, are required. Sections 32.1 and 35.1 do exempt from the record duties in 31, 32, 34 and 35. Inside the Regulations a bare section number means the Regulations.
+
+Answer format, one line per problem, most serious first:
+FAULT | <rule id> | <field> | <WRONG, MISSING or DOUBTFUL> | <exact words of the law> | <exact words of the rule> | <smallest correction>
+Use WRONG or MISSING only when the quoted law proves it. Then one line: CLEAN: <ids of every rule you checked and found no fault in>. Every rule id must appear in one list or the other.
+
+
+OFFICIAL TEXT
+[D-LARGE-CASH-RECORD] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: large cash transaction record means a record that indicates the receipt of an amount of $10,000 or more in cash in a single transaction and that contains the following information: (a) the date of the receipt; (b) if the amount is received for deposit into an account, the number of the account, the name of each account holder and the time of the deposit or an indication that the deposit is made in a night deposit box outside the recipient’s normal business hours; (c) the name and address of every other person or entity that is involved in the transaction, the nature of their principal business or their occupation and, in the case of a person, their date of birth; (d) the type and amount of each fiat currency involved in the receipt; (e) the method by which the cash is received; (f) if applicable, the exchange rates used and their source; (g) the number of every other account that is affected by the transaction, the type of account and the name of each account holder; (h) every reference number that is connected to the transaction and has a function equivalent to that of an account number; (i) the purpose of the transaction; (j) the following details of the remittance of, or in exchange for, the cash received: (i) the method of remittance, (ii) if the remittance is in funds, the type and amount of each type of funds involved, (iii) if the remittance is not in funds, the type of remittance and its value, if different from the amount of cash received, and (iv) the name of every person or entity involved in the remittance and their account number or policy number or, if they have no account number or policy number, their identifying number; and (k) if the amount is received by a dealer in precious metals and precious stones for the sale of precious metals, precious stones or jewellery, (i) the type of precious metals, precious stones or jewellery, (ii) the value of the precious metals, precious stones or jewellery, if different from the amount of cash received, and (iii) the wholesale value of the precious metals, precious stones or jewellery. ( relevé d’opération importante en espèces )
+FRENCH: relevé d’opération importante en espèces Document constatant la réception d’une somme en espèces de 10 000 $ ou plus au cours d’une seule opération et où sont consignés les renseignements suivants : a) la date de réception; b) s’il s’agit d’un dépôt, l’heure à laquelle il est fait ou, s’il est fait dans une boîte de dépôt de nuit hors des heures d’ouverture, une mention à cet effet ainsi que le numéro du compte et le nom de chaque titulaire du compte; c) les nom et adresse de toute autre personne ou entité qui a participé à l’opération, la nature de son entreprise principale ou sa profession et, dans le cas d’une personne, sa date de naissance; d) les type et montant de chaque monnaie fiduciaire liée à la réception; e) la manière dont la somme en espèces a été reçue; f) le cas échéant, les taux de change utilisés et leur source; g) pour tout autre compte touché par l’opération, le numéro du compte, le type de compte et le nom de chaque titulaire du compte; h) les numéros de référence, liés à l’opération, qui tiennent lieu de numéro de compte; i) l’objet de l’opération; j) les détails ci-après à l’égard de la remise de la somme reçue ou de la remise faite en échange de la somme : (i) la manière dont la remise est faite, (ii) si la remise prend la forme de fonds, les types de fonds en cause et la somme en cause, pour chaque type, (iii) si la remise prend une autre forme, la forme en cause et, si elle diffère de la somme reçue en espèces, la valeur de la remise, (iv) le nom des personnes ou entités liées à la remise, ainsi que leur numéro de compte ou de police ou, à défaut, leur numéro d’identification; k) s’il s’agit d’une somme reçue par un négociant en métaux précieux et pierres précieuses pour la vente de métaux précieux, de pierres précieuses ou de bijoux : (i) les types de métaux précieux, de pierres précieuses ou de bijoux en cause, (ii) leur valeur, si elle diffère de la somme reçue en espèces, (iii) leur prix de gros. ( large cash transaction record )
+
+[D-LARGE-VC-RECORD] Regulations SOR/2002-184 s. 1(2)
+ENGLISH: large virtual currency transaction record means a record that indicates the receipt of an amount of $10,000 or more in virtual currency in a single transaction and that contains the following information: (a) the date of the receipt; (b) if the amount is received for deposit into an account, the name of each account holder; (c) the name and address of every other person or entity that is involved in the transaction, the nature of their principal business or their occupation and, in the case of a person, their date of birth; (d) the type and amount of each virtual currency involved in the receipt; (e) the exchange rates used and their source; (f) the number of every other account that is affected by the transaction, the type of account and the name of each account holder; (g) every reference number that is connected to the transaction and has a function equivalent to that of an account number; (h) every transaction identifier, including the sending and receiving addresses; and (i) if the amount is received by a dealer in precious metals and precious stones for the sale of precious metals, precious stones or jewellery, (i) the type of precious metals, precious stones or jewellery, (ii) the value of the precious metals, precious stones or jewellery, if different from the amount of virtual currency received, and (iii) the wholesale value of the precious metals, precious stones or jewellery. ( relevé d’opération importante en monnaie virtuelle )
+FRENCH: relevé d’opération importante en monnaie virtuelle Document constatant la réception d’une somme en monnaie virtuelle de 10 000 $ ou plus au cours d’une seule opération et où sont consignés les renseignements suivants : a) la date de réception; b) si la somme est reçue pour être portée au crédit d’un compte, le nom de chaque titulaire du compte; c) les nom et adresse de toute autre personne ou entité qui a participé à l’opération, la nature de son entreprise principale ou sa profession et, dans le cas d’une personne, sa date de naissance; d) les type et montant de chaque monnaie virtuelle liée à la réception; e) le cas échéant, les taux de change utilisés et leur source; f) pour tout autre compte touché par l’opération au cours de laquelle la réception a lieu, le numéro du compte, le type de compte et le nom de chaque titulaire du compte; g) les numéros de référence, liés à l’opération, qui tiennent lieu de numéro de compte; h) les identifiants de l’opération, y compris l’adresse d’envoi et l’adresse de réception; i) s’il s’agit d’une somme reçue par un négociant en métaux précieux et pierres précieuses pour la vente de métaux précieux, de pierres précieuses ou de bijoux : (i) les types de métaux précieux, de pierres précieuses ou de bijoux en cause, (ii) leur valeur, si elle diffère de la somme reçue en monnaie virtuelle, (iii) leur prix de gros. ( large virtual currency transaction record )
+
+ENCODED RULES (JSON)
+[
+ {
+  "id": "PCMLTFR-D-LARGE-CASH-RECORD",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Large cash transaction record means a record of receipt of at least $10,000 in cash in a single transaction containing the listed receipt, account, party, currency, method, exchange rate, reference, purpose, remittance, and precious metals information. Nested fiat currency, funds, dealer in precious metals and precious stones, precious metal, precious stones, and jewellery definitions are named gaps. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the record indicates receipt of at least $10,000 in cash in a single transaction",
+   "paragraph (a) requires the date of the receipt",
+   "paragraph (b), if the amount is received for deposit into an account, requires the number of the account, the name of each account holder and the time of the deposit or an indication that the deposit is made in a night deposit box outside the recipient’s normal business hours",
+   "paragraph (c) requires the name and address of every other person or entity that is involved in the transaction, the nature of their principal business or their occupation and, in the case of a person, their date of birth",
+   "paragraph (d) requires the type and amount of each fiat currency involved in the receipt",
+   "paragraph (e) requires the method by which the cash is received",
+   "paragraph (f), if applicable, requires the exchange rates used and their source",
+   "paragraph (g) requires the number of every other account that is affected by the transaction, the type of account and the name of each account holder",
+   "paragraph (h) requires every reference number that is connected to the transaction and has a function equivalent to that of an account number",
+   "paragraph (i) requires the purpose of the transaction",
+   "paragraph (j) requires the following details of the remittance of, or in exchange for, the cash received",
+   "paragraph (j)(i) requires the method of remittance",
+   "paragraph (j)(ii), if the remittance is in funds, requires the type and amount of each type of funds involved",
+   "paragraph (j)(iii), if the remittance is not in funds, requires the type of remittance and its value, if different from the amount of cash received",
+   "paragraph (j)(iv) requires the name of every person or entity involved in the remittance and their account number or policy number or, if they have no account number or policy number, their identifying number",
+   "paragraph (k) applies if the amount is received by a dealer in precious metals and precious stones for the sale of precious metals, precious stones or jewellery",
+   "paragraph (k)(i) requires the type of precious metals, precious stones or jewellery",
+   "paragraph (k)(ii) requires the value of the precious metals, precious stones or jewellery, if different from the amount of cash received",
+   "paragraph (k)(iii) requires the wholesale value of the precious metals, precious stones or jewellery"
+  ],
+  "overrides": [],
+  "quote": "large cash transaction record means a record that indicates the receipt of an amount of $10,000 or more in cash in a single transaction and that contains the following information:",
+  "formula": null,
+  "amounts": [
+   [
+    "large cash threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-CASH",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ },
+ {
+  "id": "PCMLTFR-D-LARGE-VC-RECORD",
+  "provision": "1(2)",
+  "section": "1",
+  "kind": "definition",
+  "actor": "the Act",
+  "statement": "Large virtual currency transaction record means a record of receipt of at least $10,000 in virtual currency in a single transaction containing the listed receipt, account, party, currency, exchange rate, reference, transaction identifier, and precious metals information. The French text of paragraph (e) adds “le cas échéant” (if applicable), which the English text of paragraph (e) does not state. Nested dealer in precious metals and precious stones, precious metal, precious stones, and jewellery definitions are named gaps. Prose conditions are marked debt under Design Plan v2. The $10,000 threshold remains prose because Cond has no reporting transaction domain; no formula is encoded.",
+  "conditions": [
+   "the record indicates receipt of at least $10,000 in virtual currency in a single transaction",
+   "paragraph (a) requires the date of the receipt",
+   "paragraph (b), if the amount is received for deposit into an account, requires the name of each account holder",
+   "paragraph (c) requires the name and address of every other person or entity that is involved in the transaction, the nature of their principal business or their occupation and, in the case of a person, their date of birth",
+   "paragraph (d) requires the type and amount of each virtual currency involved in the receipt",
+   "paragraph (e) requires the exchange rates used and their source",
+   "paragraph (f) requires the number of every other account that is affected by the transaction, the type of account and the name of each account holder",
+   "paragraph (g) requires every reference number that is connected to the transaction and has a function equivalent to that of an account number",
+   "paragraph (h) requires every transaction identifier, including the sending and receiving addresses",
+   "paragraph (i) applies if the amount is received by a dealer in precious metals and precious stones for the sale of precious metals, precious stones or jewellery",
+   "paragraph (i)(i) requires the type of precious metals, precious stones or jewellery",
+   "paragraph (i)(ii) requires the value of the precious metals, precious stones or jewellery, if different from the amount of virtual currency received",
+   "paragraph (i)(iii) requires the wholesale value of the precious metals, precious stones or jewellery"
+  ],
+  "overrides": [],
+  "quote": "large virtual currency transaction record means a record that indicates the receipt of an amount of $10,000 or more in virtual currency in a single transaction and that contains the following information:",
+  "formula": null,
+  "amounts": [
+   [
+    "large virtual currency threshold in dollars",
+    10000,
+    1
+   ]
+  ],
+  "defLinks": [
+   "PCMLTFR-D-VIRTUAL-CURRENCY",
+   "PCMLTFR-D-PERSON",
+   "PCMLTFR-D-ENTITY"
+  ]
+ }
+]
+
+All definition ids that exist: PCMLTFR-D-ACT, PCMLTFR-D-CASH, PCMLTFR-D-CENTRE, PCMLTFR-D-CLIENT, PCMLTFR-D-CPS, PCMLTFR-D-EFT, PCMLTFR-D-ENTITY, PCMLTFR-D-FINAL-RECEIPT, PCMLTFR-D-FINANCIAL-ENTITY, PCMLTFR-D-FMSB, PCMLTFR-D-INITIATION, PCMLTFR-D-IEFT, PCMLTFR-D-LARGE-CASH-RECORD, PCMLTFR-D-LARGE-VC-RECORD, PCMLTFR-D-MSB, PCMLTFR-D-PERSON, PCMLTFR-D-PRESCRIBED, PCMLTFR-D-PUBLIC-BODY, PCMLTFR-D-VIRTUAL-CURRENCY
