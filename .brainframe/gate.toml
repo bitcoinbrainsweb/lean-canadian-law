@@ -1,0 +1,9 @@
+# The merge gate of this fork on Narwhal (bitcoinbrainsweb plan ci-off-github-2026-12-21; joined by
+# the repair of plan lean-compliance-program-2026-12-22). brainframedashboard
+# deploy/bf-glm/narwhal_gate.py runs `check` from a clean worktree of the head, as bf-gate, with a
+# built environment and no secrets, and posts the merge-gate commit status. GitHub Actions does
+# not run for this fork. Upstream richardsondx/lean-canadian-law keeps its own workflows.
+# needs: host packages narwhal-gate-deps.sh installs (the check never installs them).
+check = "bash .brainframe/gate.sh"
+timeout = 1800
+needs = ["lean"]
