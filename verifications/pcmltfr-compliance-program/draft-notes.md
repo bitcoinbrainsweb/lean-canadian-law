@@ -44,6 +44,10 @@ There are no typed formulas or typed conditions. Prose conditions are marked deb
 
 This is the first-pass drafting run. No independent second reading was performed, as required by the issue.
 
+## Continuation and CI evidence
+
+The continuation run inspected the three failed jobs at head `4f673df4d80610f30a87f2adc318635e24c1dca0`. The build, generated-files, and design-rules jobs have no executed steps or retrievable logs. Each GitHub check annotation states: `The job was not started because your account is locked due to a billing issue.` These failures do not report a generator, Lean, or repository-check fault. The required local checks remain the available code verification evidence.
+
 ## Judgment calls for the second reader
 
 - `PCMLTFR-156-1C`: subparagraphs (i) to (v) are retained as five separate conditions of the paragraph-level duty rather than separate operative rules; each factor, including both affiliation branches in (iv), is preserved.
